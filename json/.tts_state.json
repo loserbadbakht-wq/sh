@@ -895,6 +895,14 @@
     "file": "item_011.mp3",
     "hash": "f65157752e8c95de7ce3c32a0dd8a43dc2eb29910bcbc0ce6035b57d0a5a9f1d"
   },
+  "https://i.pximg.net/img-original/img/2023/03/01/03/35/14/105807890_p0.jpg": {
+    "file": "item_008.mp3",
+    "hash": "5546d1f91b127abe27db814c9d9f0c642b3290db8cfb5f604ecb49d6becd291a"
+  },
+  "https://i.pximg.net/img-original/img/2023/03/01/03/35/14/105807890_p2.jpg": {
+    "file": "item_009.mp3",
+    "hash": "af96846654eea76e58373e40e1ce938dc9ae0709184964d808d19d6167a4018e"
+  },
   "https://i.pximg.net/img-original/img/2023/03/18/10/12/18/106317443_p0.png": {
     "file": "item_004.mp3",
     "hash": "74734939f9e15b596b108cfe0f7191c3142c4d84139398ec4949230c37853df1"
@@ -902,6 +910,14 @@
   "https://i.pximg.net/img-original/img/2023/04/13/17/01/11/82386085_p8.png": {
     "file": "item_014.mp3",
     "hash": "6209140bf693d4f1597bab092d41fa4675c4c30053c15465d36fa80fada19ecc"
+  },
+  "https://i.pximg.net/img-original/img/2023/04/28/12/43/56/107592859_p1.jpg": {
+    "file": "item_010.mp3",
+    "hash": "5b99e9b1fae7d9dfd559c1219dd84ef84df2ae3ab9c6386944ec6697a0185fcc"
+  },
+  "https://i.pximg.net/img-original/img/2023/04/28/12/43/56/107592859_p11.jpg": {
+    "file": "item_005.mp3",
+    "hash": "2122e80dc47e60219fb2039a83295671b587cb0077c2d9d3e9d2b5b5e5ebce93"
   },
   "https://i.pximg.net/img-original/img/2023/06/03/22/15/01/108696734_p0.jpg": {
     "file": "item_001.mp3",
@@ -942,6 +958,10 @@
   "https://i.pximg.net/img-original/img/2023/12/30/02/06/06/114676382_p0.png": {
     "file": "item_002.mp3",
     "hash": "2a28336577a7518a49a7ff4e8a86b36b117ebdfdfe2805d3ffd9eab5b2614bc8"
+  },
+  "https://i.pximg.net/img-original/img/2023/12/31/20/50/06/114736677_p0.jpg": {
+    "file": "item_015.mp3",
+    "hash": "e0970aae57498271c70cd80e498b19dd04ffcf8f900970bf37a3fa28eeb01f49"
   },
   "https://i.pximg.net/img-original/img/2024/04/05/01/45/09/117555332-b1a91deb89b0e94754d14a259e9317e6_p0.png": {
     "file": "item_005.mp3",
@@ -2299,6 +2319,10 @@
     "file": "item_003.mp3",
     "hash": "c9aa996808da5f3971189a954fed787c01f05cdb45b1bad8492c2c237fc0b6f1"
   },
+  "https://i.pximg.net/img-original/img/2026/12/04/19/06/50/152829843_p0.jpg": {
+    "file": "item_016.mp3",
+    "hash": "bba96b3bf4aaa558d82ad88c888e1c3d09022cb8ecbe74ae0126d67c76f6d461"
+  },
   "https://i.pximg.net/img-original/img/2026/12/04/22/37/36/152839323_p0.jpg": {
     "file": "item_000.mp3",
     "hash": "450f15a8888b050e3646c26d917b06f69d14f334bedc4a1ca9474231da2e5171"
@@ -3135,6 +3159,10 @@
     "file": "Crimson_Desert_is_one_of_2026's_most_successful_re.mp3",
     "hash": "3156b5f80569cd751918463e012fe3cd4b57d22839e64f23ea52e5a08efeb6f6"
   },
+  "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes": {
+    "file": "Crusader_Kings_3's_Silk_and_Silver_update_recently.mp3",
+    "hash": "7bc85c9ddbd33889acc5e67beb4a99849c818bde0488a129e200c5c397ebd61b"
+  },
   "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home": {
     "file": "A_YouTuber_being_sued_by_MindsEye_developer_Build_.mp3",
     "hash": "3c114f50557990358930fd26553c6c382a94cb356b9811314a8c395eaa7cd27d"
@@ -3631,6 +3659,10 @@
     "file": "The_21_year_old_responsible_for_hacking_Rockstar_G.mp3",
     "hash": "e21dff35de87a5da125dbd7003c9f052f90c5e044f06add740fddcee64004411"
   },
+  "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame": {
+    "file": "GTA_6_players_have_managed_to_break_into_a_map_hou.mp3",
+    "hash": "9a712b2b7db26433d878685ff4d35a89a6bb38d71e73fd1bf7c253774fc63105"
+  },
   "https://www.eurogamer.net/gta-6-love-and-destruction-captivating-dynamic-at-heart": {
     "file": "GTA_is_legendary_for_enabling_players_to_indulge_i.mp3",
     "hash": "de25eee13b5a5141ede7287dd444b4120f24531816420690fbcb86bc0ea07631"
@@ -3894,6 +3926,10 @@
   "https://www.eurogamer.net/marvels-wolverine-top-seling-september-us-circana": {
     "file": "Marvel's_Wolverine_may_not_have_had_the_best_criti.mp3",
     "hash": "18c969f428026f3798f38c394b6050a5bea38b445706da786c598810803fa08b"
+  },
+  "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush": {
+    "file": "The_lukewarm_and_often_divisive_reaction_to_Marvel.mp3",
+    "hash": "fde64900d3a5cceec23a2f337a17bcf1ed0c697a9dd8a652284ca1ec2605acc4"
   },
   "https://www.eurogamer.net/masahiro-sakurai-generative-ai-famitsu": {
     "file": "Masahiro_Sakurai,_the_designer_behind_many_iconic_.mp3",
@@ -4883,6 +4919,10 @@
     "file": "Grand_Theft_Auto_6_has_everything_you_could_possib.mp3",
     "hash": "b43cb7b9ed1f49108944a3c6e6e37ba74d1f7cf0f4ec27b06f9ac56d0d704ba7"
   },
+  "https://www.ign.com/articles/arkham-horror-the-card-game-is-coming-to-pc-and-mac-in-2027": {
+    "file": "item_004.mp3",
+    "hash": "a702c4e88f1bab03e01aea0643076075fb5ef7bb5a1b8c960e45c3d7a520f4de"
+  },
   "https://www.ign.com/articles/as-xbox-turns-25-ceo-asha-sharma-says-a-single-person-will-soon-be-able-to-wield-capabilities-that-once-required-entire-nations": {
     "file": "Xbox_chief_Asha_Sharma_has_discussed_her_vision_of.mp3",
     "hash": "266100531c3c4303de389b15b0b1f49bc92a28c3079590958b4ab92bac4daabd"
@@ -4914,6 +4954,10 @@
   "https://www.ign.com/articles/avengers-doomsday-director-says-opening-scene-delivers-the-highest-stakes-you-could-possibly-imagine": {
     "file": "Director_Joe_Russo_has_teased_that_Avengers_Doomsd.mp3",
     "hash": "f0bc8dcd48bc89e2c0a34387d752dc334b37becf8f9b7aec932fa336b6bbff17"
+  },
+  "https://www.ign.com/articles/avengers-doomsday-gets-special-anti-piracy-collaboration-at-japanese-movie-theaters": {
+    "file": "Avengers_Doomsday_hits_theaters_this_month,_but_mo.mp3",
+    "hash": "a9a3847dabccfc58059ed524ec0067b1fab4f962f67d342048a3c9547f3ac766"
   },
   "https://www.ign.com/articles/avengers-doomsday-poster-gives-us-our-closest-look-at-doctor-dooms-mask-yet": {
     "file": "Marvel_Studios_has_released_a_new_Avengers_Doomsda.mp3",
@@ -5179,6 +5223,10 @@
     "file": "Captain_Price_actor_Barry_Sloane_wants_to_be_in_th.mp3",
     "hash": "f58c35b12ec511d366538fce2d816129a04b6b50d9a4781aadc46c723fb0c61c"
   },
+  "https://www.ign.com/articles/carly-rae-jepsen-plays-gta-6-in-new-video-featuring-one-of-the-games-best-missions": {
+    "file": "Pop_star_Carly_Rae_Jepsen_might_be_one_of_the_bigg.mp3",
+    "hash": "d7f11e5258d05ae42792e7914238ccecac8db73b7f3d72692fa11e692f66d713"
+  },
   "https://www.ign.com/articles/cd-projekt-red-used-ai-to-alter-geralts-voice-due-to-polish-actors-health-issues": {
     "file": "The_Witcher_3_is_getting_a_new_expansion_more_than.mp3",
     "hash": "5ce8ff683d4c301cad00a5dd66ed74c7adb2e6355ca61512556be2257b4c9ba0"
@@ -5370,6 +5418,10 @@
   "https://www.ign.com/articles/denis-villeneuve-praises-human-creativity-over-ai-prompts-almost-announces-new-bond": {
     "file": "Denis_Villeneuve_Praises_Human_Creativity_Over_AI_.mp3",
     "hash": "6a64fc5d2ad452863cefc1933fc0cb67463352465f77f1ea923fd24d704a43a6"
+  },
+  "https://www.ign.com/articles/denis-villeneuve-prays-dunesday-will-be-a-celebration-of-cinema-after-dune-part-3s-release-date-was-crashed-by-avengers-doomsday": {
+    "file": "Director_Denis_Villeneuve_has_made_peace_with_Dune.mp3",
+    "hash": "6030c4afde3aa537401eb7fb1e582124453a6220448783a8b6e156644ecf2a8f"
   },
   "https://www.ign.com/articles/denis-villeneuve-was-deeply-disappointed-by-disneys-decision-to-release-avengers-doomsday-on-the-same-day-as-dune-part-three": {
     "file": "Denis_Villeneuve_has_revealed_his_disappointment_a.mp3",
@@ -5602,6 +5654,10 @@
   "https://www.ign.com/articles/fortis-games-closes-with-over-400-jobs-impacted": {
     "file": "Fortis_Games,_a_studio_behind_mobile_titles_like_T.mp3",
     "hash": "7aa168c72cd2ab63c0ff171a8912e4073812f308df937f0fde8c4a9592c757de"
+  },
+  "https://www.ign.com/articles/fortnite-confirms-extended-treasure-hours-after-fans-campaign-for-the-pirate-token-at-seasons-end": {
+    "file": "Epic_Games_has_officially_confirmed_Extended_Treas.mp3",
+    "hash": "f9e016ba032f5bdf8c5fd61d78f55d5a5177e0b1d893f3957ceb75cdc4342887"
   },
   "https://www.ign.com/articles/fortnite-pirate-shop-token-hunt-sparked-wave-of-profiteering": {
     "file": "Fortnite_Players_Are_Doing_Things_Epic_Would_Proba.mp3",
@@ -6187,6 +6243,10 @@
     "file": "Scrolling_social_media_in_GTA_6_is_more_than_a_dis.mp3",
     "hash": "f84cb8fbd57e1e0fc052e518986ca8147673faf0836fe7b3d151564dfc66acde"
   },
+  "https://www.ign.com/articles/infamous-red-carpet-gatecrasher-rushes-thor-actor-chris-hemsworth-at-avengers-doomsday-event": {
+    "file": "An_Avengers_Doomsday_event_was_interrupted_when_an.mp3",
+    "hash": "862c92d08c05cfc8e69bf29709f363d6712ce63bf52dcf5b3c7f5dcb166a3b6c"
+  },
   "https://www.ign.com/articles/infinity-nikki-players-baffled-after-elon-musks-mom-appears-in-games-update-trailers": {
     "file": "Infinity_Nikki_players_were_baffled_when_Elon_Musk.mp3",
     "hash": "69e1eb883f5a19603e909955f41d3c54f6275bfad02ea052f071ffd123c880a8"
@@ -6534,6 +6594,14 @@
   "https://www.ign.com/articles/marvels-iron-man-game-gets-2027-release-date-and-first-trailer-with-cameos-from-black-panther-madame-masque-and-more": {
     "file": "Marvel\u2019s_Iron_Man_game_has_gotten_its_first_offici.mp3",
     "hash": "970b8b56c2ac47f4d19baf58b6acffdeb2efc3dfa08aba420f08cc8972b405b0"
+  },
+  "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak": {
+    "file": "A_report_from_Bloomberg_suggests_the_debut_trailer.mp3",
+    "hash": "1dfba37e8baccb8df18a8273c920396bcc0f9183b6c69221e3507f8c4106a252"
+  },
+  "https://www.ign.com/articles/marvels-wolverine-update-adds-expanded-combat-options-new-suit-nightmare-trials-and-more": {
+    "file": "Marvel's_Wolverine_just_got_a_free_new_update,_rev.mp3",
+    "hash": "f4225c9d2c6ac6e15ad2a725a0fc70b90b4f464a6de19ffb1fd644e707a62c6a"
   },
   "https://www.ign.com/articles/masahiro-sakurai-shrugs-off-ai-games-as-unprofitable-titles-as-clones-and-mods-boom": {
     "file": "Super_Smash_Bros_creator_Masahiro_Sakurai_explaine.mp3",
@@ -6943,6 +7011,10 @@
     "file": "A_Pok\u00e9mon_fan_is_going_viral_after_showing_off_the.mp3",
     "hash": "c914dd47a805240e5b0eb36a2ad1953a7a1debfa73c16ce7cd5338314de74d4e"
   },
+  "https://www.ign.com/articles/pokemon-gets-runway-ready-with-30th-anniversary-gcds-luxury-fashion-collab": {
+    "file": "Italian_luxury_streetwear_brand_GCDS_is_bringing_t.mp3",
+    "hash": "656e494602d3d1328da5074f62546b7be2d3df2db067fbaf8c418445c28f2575"
+  },
   "https://www.ign.com/articles/pokemon-unite-offline-2027-in-game-sales-suspended": {
     "file": "Pokemon_Unite_will_end_service_on_March_23,_2027,_.mp3",
     "hash": "07c5c285259bf001d85c1b650e6205d3894ea215a8be5b57d99171f7be673443"
@@ -7161,7 +7233,7 @@
   },
   "https://www.ign.com/articles/rockstars-rob-nelson-on-how-gta-6-makes-money-matter-more-than-gta-5-and-red-dead-redemption-2-ever-did": {
     "file": "GTA_6_head_of_development_Rob_Nelson_has_explained.mp3",
-    "hash": "c869fe2965e3eff36d04cce90a8cf4e5f3a6449d715337892a223f888c91b5a1"
+    "hash": "6c52982a053b65d29f70830af78a94ddd081cd9bc851a7f9ac4382c20ab7e74d"
   },
   "https://www.ign.com/articles/roger-craig-smith-replaced-original-phantom-blade-zero-actor": {
     "file": "In_the_trailers_leading_up_to_launch,_Phantom_Blad.mp3",
@@ -7198,6 +7270,10 @@
   "https://www.ign.com/articles/scott-pilgrim-and-ramona-flowers-join-fortnite-this-week": {
     "file": "Scott_Pilgrim_takes_on_the_world_of_Fortnite_later.mp3",
     "hash": "467920436fdcc0a1d166b09ce7d5615ad2719b37978b042dda0d85fc406d9995"
+  },
+  "https://www.ign.com/articles/sean-murray-working-on-light-no-fire-every-day": {
+    "file": "Sean_Murray_says_that_Light_No_Fire_is_still_happe.mp3",
+    "hash": "4430d631a494159dcbf7f4b2b1babf4cdbb312e36960dcd86c4ade3e071fa534"
   },
   "https://www.ign.com/articles/sebastian-stan-bucky-fate-avengers-doomsday": {
     "file": "Sebastian_Stan_has_fueled_MCU_fan_fears_that_Bucky.mp3",
@@ -7359,6 +7435,10 @@
     "file": "Spectrum_customers_can_get_a_free_internet_upgrade.mp3",
     "hash": "ef13b5cac89a157c6f2b79c04daf50498fa521bf36b1f9c68fefb46eb8f658c6"
   },
+  "https://www.ign.com/articles/spider-man-beyond-the-spider-verse-teaser-suggests-brand-new-day-post-credits-scene-was-pointing-to-miles-morales-all-along": {
+    "file": "A_new_teaser_trailer_for_Spider_Man_Beyond_the_Spi.mp3",
+    "hash": "15b4ec3411abc0af814368f41b17e003f89707bfb2bff3879008cc2fa9230d06"
+  },
   "https://www.ign.com/articles/spider-man-brand-new-day-re-release-with-new-footage-sets-december-release-date-tickets-on-sale-this-week": {
     "file": "Marvel_Studios_has_revealed_the_release_date_for_i.mp3",
     "hash": "7eb3857ac6bbe2a2e38d9a8aa8e600dd8ba94ba6d23d2f481e93a0400567f7d8"
@@ -7510,6 +7590,10 @@
   "https://www.ign.com/articles/the-game-awards-2026-will-stream-live-on-roblox-for-the-first-time-complete-with-voting-and-virtual-merch": {
     "file": "The_Game_Awards_is_coming_to_Roblox_for_the_first_.mp3",
     "hash": "8c9c67070d8673640d65481c1dfba7f9107b7c03fa5772e35005ad0ca80713ea"
+  },
+  "https://www.ign.com/articles/the-game-awards-live-music-gta-6": {
+    "file": "A_live_performance_of_GTA_6\u2019s_soundtrack_is_headin.mp3",
+    "hash": "cc35f4e14a9e15d9388681661e28423f26e8b48e74a05a4c91a214344022890e"
   },
   "https://www.ign.com/articles/the-gta-leaker-who-revealed-lucia-after-hacking-rockstar-through-his-hotel-tv-pleads-guilty": {
     "file": "Arion_Kurtaj,_21,_pleads_guilty_to_cybercrimes_rel.mp3",
@@ -7854,6 +7938,10 @@
   "https://www.ign.com/articles/wow-forever-december-1-hotfix-is-showing-the-cracks-in-blizzards-reboot": {
     "file": "Now_that_WoW_Forever_has_been_around_for_about_a_m.mp3",
     "hash": "7e5aad98260abdf59e199fb72d046be601a240ab52b1483f71e2117955e82073"
+  },
+  "https://www.ign.com/articles/wow-forever-gets-pirate-raid-teaser-check-out-a-first-look": {
+    "file": "WoW_Forever's_raids_don't_open_until_December_9,_b.mp3",
+    "hash": "ce8838f19f343cdb717848e7d396d2a00ec83347f6a4be97ff29af789efed8a1"
   },
   "https://www.ign.com/articles/wow-forever-has-a-weekly-quest-that-can-reward-up-to-100-gold-and-players-dont-love-it": {
     "file": "Just_a_couple_days_after_Blizzard_changed_the_way_.mp3",
@@ -9343,6 +9431,10 @@
     "file": "item_044.mp3",
     "hash": "92421f7c1a1a8b122b5b4c8107f07a8a9824acf7e2233cff816233945685cc56"
   },
+  "https://x.com/KitsuneTenma/status/2128927322652790859": {
+    "file": "item_011.mp3",
+    "hash": "3101cbcdf7e0729f10f1e05c5c8723f18be1bfacb6a03a88bdff9dd9f2481e1f"
+  },
   "https://x.com/Kittaryn/status/2119141250196541795": {
     "file": "item_002.mp3",
     "hash": "8ad422d69ddef97dc44a49689ebdc9c70e890aac9abeb421b0ba4dfbd78f6313"
@@ -9927,6 +10019,10 @@
     "file": "item_049.mp3",
     "hash": "d75cf0336dbafa6335f1e199a9d72f660af81d10504ddd7cbaa1e908ca7c593d"
   },
+  "https://x.com/T__abasco/status/2128863069313155341": {
+    "file": "item_013.mp3",
+    "hash": "07f8eb30a093a9bdaaad07f876f4c86091c807b4dcc05fd7664af7b5feb2e32e"
+  },
   "https://x.com/TakasakiSaito/status/2120887086735913108": {
     "file": "item_019.mp3",
     "hash": "3230981166a0e3949d04e5f903fc304975644626a6bf72c918a857eed9b27686"
@@ -10038,6 +10134,14 @@
   "https://x.com/Umilini2/status/2056453348279370238": {
     "file": "item_019.mp3",
     "hash": "a6ac32c7319054d3d5d1fb02be91d718b7227cc68c970decbd889fa4647376a6"
+  },
+  "https://x.com/Uouououo_w/status/2127724961590829319": {
+    "file": "item_001.mp3",
+    "hash": "8bbb7f8ef63d629c04aa0b006b0e76baa415bf49676ab904b9234630de7d5b3a"
+  },
+  "https://x.com/Uouououo_w/status/2128812190652305543": {
+    "file": "item_000.mp3",
+    "hash": "7b5c01942c26276d854d8ef1ef67a3d327e203d36845fcfd22577ab31088b23a"
   },
   "https://x.com/User2265774/status/2113649904472240253": {
     "file": "item_006.mp3",
@@ -10667,6 +10771,10 @@
     "file": "item_027.mp3",
     "hash": "6a096ad12710eb6e0f3624b123c505f3141c402962d995e65cfbea6f062a2529"
   },
+  "https://x.com/castussan/status/2128866994791526475": {
+    "file": "item_004_1.mp3",
+    "hash": "a5ec60e617e020f2fae1d4913b9bc154453370d33e7ad78e98582f0423cb3b3c"
+  },
   "https://x.com/cat_coffee_111/status/2116512769138995579": {
     "file": "item_002.mp3",
     "hash": "682de99875d948d98007618ab1546e3449daacb7f3c7603ef60a5474094c860b"
@@ -10778,6 +10886,10 @@
   "https://x.com/cutegirlsart/status/2123519736051122473": {
     "file": "item_003.mp3",
     "hash": "0ffee9d47969834564f7d72d5439ed6b89d83e7d87d16317a915289bc1b12867"
+  },
+  "https://x.com/cy544444/status/1871949371505516619": {
+    "file": "item_012.mp3",
+    "hash": "eb4ca6bddbef9ab336e25388ab9bd4220fddcfeef8441703a161b5c8b38636b8"
   },
   "https://x.com/da1_sae/status/2024135311740280998": {
     "file": "item_048.mp3",
@@ -10903,6 +11015,14 @@
     "file": "item_013.mp3",
     "hash": "47f062e534d389c4980aab50d3ca9a93177fd5b3ca3947373369971488454c80"
   },
+  "https://x.com/du9535/status/2126133363916640739": {
+    "file": "item_017.mp3",
+    "hash": "4b05168191df8ad28158171f2ac8b16caa3c6a7040853103afcf794dd10b34d3"
+  },
+  "https://x.com/du9535/status/2127337267752743068": {
+    "file": "item_018.mp3",
+    "hash": "6e2bcc0fa92788ba324d455f29c30286d57715c8e27797745c1f44582ac070e9"
+  },
   "https://x.com/duwang233/status/2116892100667359290": {
     "file": "item_028.mp3",
     "hash": "41e097ca49c8e2c5b68976a5b619312a268e320089c9e33b4ec381e93d0955de"
@@ -10916,7 +11036,7 @@
     "hash": "4b4ab97e9891c9f067c4ef8c3acd938e81edda9d8861c1b320542ce2956cbd4e"
   },
   "https://x.com/eardoor_1022/status/2126172587323707838": {
-    "file": "item_024.mp3",
+    "file": "item_043.mp3",
     "hash": "e2d3193bdb39c390efebc31650fa2ad59a84b07d1b43a976168d0d27df61615b"
   },
   "https://x.com/eardoor_1022/status/2126647898339414042": {
@@ -11619,6 +11739,10 @@
     "file": "item_005.mp3",
     "hash": "f9e7bd4e8410510d78134c262270f022b6929e7bc2f95a9b3fa567fdccddc863"
   },
+  "https://x.com/jilanzhijing/status/2128766485007073668": {
+    "file": "item_003.mp3",
+    "hash": "68d6140ab0c87c65b42a51951b49afbdf117d6fa1dd51612ed5fdd5a94ed10d3"
+  },
   "https://x.com/jiye_P1/status/2121598302018048049": {
     "file": "item_031.mp3",
     "hash": "f4fcac67b2b55e8da152f8803886a99c4ed77a54f7afba117f8b7a2c8db9791a"
@@ -12138,6 +12262,10 @@
   "https://x.com/menaeru0/status/2122052843255345617": {
     "file": "item_001.mp3",
     "hash": "9d28b629784d3775fbf1fe955a2157e7bda69ee69b44e87d2f28aafef420ed46"
+  },
+  "https://x.com/merry_mcuk/status/2120506095534002264": {
+    "file": "item_006.mp3",
+    "hash": "2f0df2829a9eab897ee1dd740cb01437be83ad88836ffff975578df835882d8b"
   },
   "https://x.com/merrysan1218/status/2116185732478058803": {
     "file": "item_028.mp3",
@@ -12667,6 +12795,10 @@
     "file": "item_026.mp3",
     "hash": "7d944e537c371244ae9b3d5376aedc95b7706ba521086faa518a57bc341a4dae"
   },
+  "https://x.com/nyangeom/status/2126772368643363028": {
+    "file": "item_014.mp3",
+    "hash": "379aa6dcf955151b25035402553b777701fd2fda8f7ed4f14d0c9deceea332b4"
+  },
   "https://x.com/nykopoi/status/2123598864418738604": {
     "file": "item_011.mp3",
     "hash": "e12ac6b5dccbb631d96069d2ff8d1eef70511718e06ae4dac5d9c1d353441082"
@@ -13150,6 +13282,10 @@
   "https://x.com/recap100ml/status/2120169198840434941": {
     "file": "item_033.mp3",
     "hash": "4f0635a0e7a018f23317c094de4508e4df501b2164a55a0111c2c33e03f50781"
+  },
+  "https://x.com/recap100ml/status/2128869525848494176": {
+    "file": "item_002.mp3",
+    "hash": "409a431f421140e75bba37e86a737074bc6347f6676738a486cd486ccb28cfcd"
   },
   "https://x.com/ree_kkr/status/1987083036358549869": {
     "file": "item_024.mp3",
@@ -14306,6 +14442,10 @@
   "https://x.com/zhinchora/status/2126077196724736380": {
     "file": "item_013.mp3",
     "hash": "8cadf61498c6c5229342fe5f91e72ca9d396e5c894a8fc40442cd0946bc1206a"
+  },
+  "https://x.com/zhinchora/status/2128247777792872489": {
+    "file": "item_007.mp3",
+    "hash": "fa8b6784d1c59d4dc932ebb6034a871ff4e38f7fa331d5c3866cc376057aa5c9"
   },
   "https://x.com/zihacheol/status/2120476929119965638": {
     "file": "item_049.mp3",
