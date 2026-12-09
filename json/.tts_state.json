@@ -203,9 +203,21 @@
     "file": "item_044.mp3",
     "hash": "c28633f85f314f07810c07c3d8bb96dc2340defaa087b3cf68b01c234c9f9f8b"
   },
+  "https://crepe.cm/en/@sosok_cm/9v90ob1": {
+    "file": "item_023.mp3",
+    "hash": "deaa68803cea48b78e0ccc788e08b643cb3f69a6a4396ed775a6532d98e14aa4"
+  },
   "https://dellmain.tumblr.com/post/795656402057183232": {
     "file": "item_005.mp3",
     "hash": "a79320c6f0b91ced0338f3daec0eb62380d8f03b9acf7c42140f5b068c8422bf"
+  },
+  "https://denimcatfish.tumblr.com/post/176427623794": {
+    "file": "item_027.mp3",
+    "hash": "bb714225be189a7bd4e5ff01658d07c3d04a82636bcbfd042a60a01fae54598b"
+  },
+  "https://denimcatfish.tumblr.com/post/182215564794": {
+    "file": "item_034.mp3",
+    "hash": "89f6d98f33f6302ee05d9f9b75fc085dd7281a78b0c514b8ca7ca0ac930996fb"
   },
   "https://dust-i1.tumblr.com/post/832713327431057408": {
     "file": "item_005.mp3",
@@ -517,7 +529,7 @@
   },
   "https://game8.co/articles/latest/petit-planet-devs-made-it-so-cozy-that-theyre-happy-if-you-do-nothing": {
     "file": "Petit_Planet_Devs_Made_It_So_Cozy_That_They\u2019re_Hap.mp3",
-    "hash": "3d3cf4ff6a400ad05e216fe30e46967947a3085cf3155bbe5e48fd2fa9974535"
+    "hash": "10d77f51f7f65a8575ec77a48d36b89e0bb401b64eadf2ffd4a7b72d028a0afe"
   },
   "https://game8.co/articles/latest/petit-planet-hoyoverses-cozy-life-sim-releases-december-4-on-pc-and-mobile": {
     "file": "Petit_Planet,_HoYoverse's_Cozy_Life_Sim,_Releases_.mp3",
@@ -626,6 +638,10 @@
   "https://game8.co/articles/latest/the-legend-of-zelda-ocarina-of-time-remake-coming-2026": {
     "file": "The_Legend_of_Zelda_Ocarina_of_Time_Remake_Coming_.mp3",
     "hash": "19d270c0c2b64233c16649807594bdc6ffe1024bbfd8184673b5b929f77ddfd5"
+  },
+  "https://game8.co/articles/latest/the-witcher-4-xbox-listing-appears-ahead-of-the-2026-game-awards": {
+    "file": "The_Witcher_4_Xbox_Listing_Appears_Ahead_of_The_20.mp3",
+    "hash": "f59456ec394a7ae7bc3d46e274ee4eb971cced5f6f8818f4e22ff6b44bec146a"
   },
   "https://game8.co/articles/latest/this-weeks-gaming-news-roundup-month-date-to-oct-25-to-oct-31": {
     "file": "This_Week\u2019s_Gaming_News_Roundup_Oct_25th_to_Oct_31.mp3",
@@ -1111,6 +1127,10 @@
     "file": "item_038.mp3",
     "hash": "f6a5d82d3d7ae3f159a33f3598633cc8d006ec5f3e585440e9102f3110ef360e"
   },
+  "https://i.pximg.net/img-original/img/2024/12/08/11/10/46/124999380_p3.jpg": {
+    "file": "item_016.mp3",
+    "hash": "5c41eb08f418414cb8f9a680badf74daf80ab9195b36d08c4d967851dbe235e6"
+  },
   "https://i.pximg.net/img-original/img/2024/12/11/05/43/24/125082989_p0.png": {
     "file": "item_028.mp3",
     "hash": "299f3071a0a4e462fd96c8e7978ee73a796083ef5962e84ddce082612a4d99a1"
@@ -1286,6 +1306,10 @@
   "https://i.pximg.net/img-original/img/2026/02/22/18/30/25/141493273_p0.jpg": {
     "file": "item_016.mp3",
     "hash": "e40897d208c247c2f4c93f0cdcce45077cb87d37de0052507acdd56025fa97eb"
+  },
+  "https://i.pximg.net/img-original/img/2026/03/02/06/06/06/141806937_p0.png": {
+    "file": "item_047.mp3",
+    "hash": "8ca4aff3861161795adde6b743372df345202db2df2fb0a2a2c6002f78e28063"
   },
   "https://i.pximg.net/img-original/img/2026/03/09/17/47/41/141289603_p11.png": {
     "file": "item_018.mp3",
@@ -2379,6 +2403,14 @@
     "file": "item_009.mp3",
     "hash": "9b1fc9fab5e8a2c053a091f147958b5bbc712f1926611625b5f6ba64abf82c8f"
   },
+  "https://i.pximg.net/img-original/img/2026/11/28/13/49/12/152582574_p0.jpg": {
+    "file": "item_005.mp3",
+    "hash": "dd73b4427d45a806d5fa141ff55ffdd8f1ae59cb4fed77ca8487d6d392cf5b32"
+  },
+  "https://i.pximg.net/img-original/img/2026/11/28/13/49/12/152582574_p1.jpg": {
+    "file": "item_006.mp3",
+    "hash": "b6faef0837a04d56e20fd04f4216517662c2f3d436552f5b953aa2a09854a631"
+  },
   "https://i.pximg.net/img-original/img/2026/11/28/20/12/45/152594539_p0.jpg": {
     "file": "item_001.mp3",
     "hash": "0e8c0d13ac60080f03687bc52e1abcdb2efa5ab67392f89789c8c506cbd974d9"
@@ -2555,6 +2587,10 @@
     "file": "item_018.mp3",
     "hash": "4e4fe457af66e76a47aefe9fa513fcca1ca35e989c23920e3dd19e06b6ea68e3"
   },
+  "https://i.pximg.net/img-original/img/2026/12/05/23/29/56/152883405_p0.jpg": {
+    "file": "item_046.mp3",
+    "hash": "5876961ec424335c3012151eb6edf42b514e2e5d4056a08526e511aa9a09c311"
+  },
   "https://i.pximg.net/img-original/img/2026/12/06/00/56/50/152887543_p0.jpg": {
     "file": "item_023.mp3",
     "hash": "b7bce3342b14209618fc667b905a030567d372f5fc94788890f7fec5c8957740"
@@ -2598,6 +2634,22 @@
   "https://i.pximg.net/img-original/img/2026/12/08/03/31/29/152975289_p0.png": {
     "file": "item_010.mp3",
     "hash": "dfb42a9435d9e5071e983090f4a8eeb02057e1713a03c8c6502a57788047db69"
+  },
+  "https://i.pximg.net/img-original/img/2026/12/08/22/04/27/153001483_p0.png": {
+    "file": "item_048.mp3",
+    "hash": "8c1a3e103043ee3b6d5bcdb6cb1b01e0c81688942e9061d6d2bef4da375d0a0a"
+  },
+  "https://i.pximg.net/img-original/img/2026/12/08/22/17/45/153002105_p10.jpg": {
+    "file": "item_009.mp3",
+    "hash": "04aae7f8f41d106ea124b54fb3766756aa9d9bbb4901b85690966de307657579"
+  },
+  "https://i.pximg.net/img-original/img/2026/12/09/00/26/32/153008083_p0.jpg": {
+    "file": "item_002.mp3",
+    "hash": "00f5641c73be5fcb49d566bd9bea4606f319598efed0b99b7c5a5cd990cbe133"
+  },
+  "https://i.pximg.net/img-original/img/2026/12/09/00/56/00/153009145_p0.jpg": {
+    "file": "item_011.mp3",
+    "hash": "43f19666723870e3d08e19ae91e4709c039d3273dd8d98cc7f6b4aaf00fc46f6"
   },
   "https://icejiangyusky.lofter.com/post/1d7497b1_3f94b937b": {
     "file": "item_006.mp3",
@@ -3015,6 +3067,10 @@
     "file": "item_011.mp3",
     "hash": "e18fe2ffe016e31944cfa7052017feb37ae88bd580386e9e6e7cb310e102799e"
   },
+  "https://therigeling.tumblr.com/post/832272230604996608": {
+    "file": "item_025.mp3",
+    "hash": "3396d51d9f7c85ecaff6f29c583def6219facd0738e53c73474d0e2bbdf95a3e"
+  },
   "https://tianling082.lofter.com/post/1f2f5744_34f30d528": {
     "file": "item_023.mp3",
     "hash": "221d16256fb1be63fd271a092018bf62039930815ad4b5e766e528762fb18b7f"
@@ -3175,6 +3231,10 @@
     "file": "item_026.mp3",
     "hash": "ae09b5b6e21fcbc8d340341ab48bbc4565a3d962ab9967353f51ad3fd75bd7c9"
   },
+  "https://www.bilibili.com/opus/1279467038052450312": {
+    "file": "item_042.mp3",
+    "hash": "111294fa2641fc5f333e8a5cdc0b5a0b1e6aa121dfb192b28f6ee99ac3ac2178"
+  },
   "https://www.bilibili.com/video/BV1KoyezME7d/": {
     "file": "item_049.mp3",
     "hash": "dac8ce979aec50a3690883a43aa1a7d4428a0c5cca1ac71a6575af8bc235aaea"
@@ -3302,6 +3362,10 @@
   "https://www.eurogamer.net/at-dead-of-night-2-the-great-hugo-sequel-announced": {
     "file": "Baggy_Cat_Games,_the_team_behind_viral_FMV_horror_.mp3",
     "hash": "d0ec5fffd6e65f0ae84979df854fb0d3c3eadb572365f7ebff0f6c94dfb05e3b"
+  },
+  "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak": {
+    "file": "A_sequel_to_Back_4_Blood,_neatly_titled_Back_4_Blo.mp3",
+    "hash": "8211f550be9fdd8f01ced5830a50c0c694b9ad753683118e456af182aab7da3c"
   },
   "https://www.eurogamer.net/battlefield-call-of-duty-sam-cooper-byron-beede-live-service": {
     "file": "EA_has_made_some_notable_leadership_changes_within.mp3",
@@ -3799,6 +3863,10 @@
     "file": "Grand_Theft_Auto_6_runs_at_30_frames_per_second_ac.mp3",
     "hash": "72f837fbdd3475d25e493de49d25f913e76a43062d9b6c98e38d1449cef63404"
   },
+  "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes": {
+    "file": "Rockstar_just_released_a_new_Grand_Theft_Auto_6_pa.mp3",
+    "hash": "499f7933bdf49f2fef02509b4f6f11f04e5821487a800a6f77d091791b9c562d"
+  },
   "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists": {
     "file": "The_love_story_between_Jason_and_Lucia_that's_at_t.mp3",
     "hash": "e3e5e85e794fb39c027e6d7c052a21e4aa5cbc2f83f6815a01957b4a994a48e6"
@@ -4275,6 +4343,10 @@
     "file": "A_free_point_and_click_adventure_based_on_Knightma.mp3",
     "hash": "fb03b86362c0259368725e72970163bf9c08faecc790b3225fd0b9db6d3a8c8c"
   },
+  "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr": {
+    "file": "Screenshots_allegedly_from_the_Star_Wars_Knights_o.mp3",
+    "hash": "489e30712d9c34da0f7d469a41599c4a4692a3c71d7cf9b40b58ddbddb58f12a"
+  },
   "https://www.eurogamer.net/legend-of-zelda-smaller-before-breath-of-the-wild": {
     "file": "The_Legend_of_Zelda_was_in_dire_straits_before_Bre.mp3",
     "hash": "f9f945bf7d54c36811e35b4004acf40abe80ec406922caaef707e592606d7022"
@@ -4526,6 +4598,10 @@
   "https://www.eurogamer.net/persona-1-remake-be-your-true-mind-leak": {
     "file": "Almost_two_minutes_of_footage_from_what_appears_to.mp3",
     "hash": "61524350dd81d1a0d677d8404057a76bdd01461e0c6de03c20741580949379e5"
+  },
+  "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal": {
+    "file": "Persona_4_Revival_lands_on_Xbox,_PlayStation_and_P.mp3",
+    "hash": "915d04848173169abab566949d2ca86550294ba0cfa41d327c08723968e4cb1b"
   },
   "https://www.eurogamer.net/persona-6-games-come-quicker-atlus": {
     "file": "Persona_6_is_still_slowly_chugging_in_the_backgrou.mp3",
@@ -5359,6 +5435,10 @@
     "file": "An_Avengers_Doomsday_car_commercial_just_revealed_.mp3",
     "hash": "c57af4fd87087eb74f97873b670814d8ea514b88a8224e380b0f99b05a1c0886"
   },
+  "https://www.ign.com/articles/avengers-doomsday-clip-shows-the-x-men-studying-the-avengers-in-early-interaction": {
+    "file": "Marvel_Studios_has_released_yet_another_new_clip_f.mp3",
+    "hash": "240ab4403999d38495f522f3eba6510f0d7444986492ae4b0260edb1465713c6"
+  },
   "https://www.ign.com/articles/avengers-doomsday-director-kills-cillian-murphy-theories-by-confirming-robert-downey-jr-is-the-only-victor-von-doom-in-the-film": {
     "file": "Avengers_Doomsday_director_Joe_Russo_has_said_the_.mp3",
     "hash": "1b88a3a30eba7174aef28da93c834b239490cbc12bb66cb6e3121d9c4a826535"
@@ -5407,6 +5487,10 @@
     "file": "The_father_of_late_Pok\u00e9mon_influencer_Avery_the_Po.mp3",
     "hash": "9a3cf0cf63a4548f2d289af270ad53548d48c35ca77deb2d7a136eba891cb0f4"
   },
+  "https://www.ign.com/articles/back-4-blood-2-closed-beta-leaks-on-steamdb-right-before-the-game-awards": {
+    "file": "Ever_since_Back_4_Blood_stopped_receiving_new_upda.mp3",
+    "hash": "6ee71e36b5b0c386b97314e172987d6d1d93b68d3f29a9bf07eb268db84a4c83"
+  },
   "https://www.ign.com/articles/baldurs-gate-3-gortash-romance-mod": {
     "file": "One_of_Baldur's_Gate_3's_main_villains,_Gortash,_c.mp3",
     "hash": "84609613123ed251d6eb95e07887b9f57ab1f5b6f5b8c404d1fc3e6cd1e8b651"
@@ -5414,6 +5498,10 @@
   "https://www.ign.com/articles/baldurs-gate-3-the-most-perfect-video-game-representation-of-dd-wizards-of-the-coast-boss-teases-announcements-in-the-not-too-distant-future": {
     "file": "Baldur's_Gate_3_may_have_come_out_all_the_way_back.mp3",
     "hash": "61b5fa376ce2ef3db6df3d4f660efed5214740ee4690d48fc9cd8edb7afa3666"
+  },
+  "https://www.ign.com/articles/batman-arkham-shadow-iron-man-vr-developer-camouflaj-returns-after-splitting-from-meta": {
+    "file": "Batman_Arkham_Shadow_developer_Camouflaj_is_back_i.mp3",
+    "hash": "a62d9e0b1384f39bf58988ef8b1c6eb145992f8edbc6040795c487c50f4d6d16"
   },
   "https://www.ign.com/articles/batman-knightfall-part-2-knightquest-release-date-box-art-fight-scene": {
     "file": "IGN_can_exclusively_reveal_that_Batman_Knightfall_.mp3",
@@ -5999,6 +6087,10 @@
     "file": "Only_four_new_LEGO_sets_are_releasing_in_early_Nov.mp3",
     "hash": "6f88874e447474ae82d2b29053f3959ff6ed1674a7ebe4c42f51f15d3445e9f4"
   },
+  "https://www.ign.com/articles/ex-dc-studios-boss-james-gunn-reportedly-attempted-to-merge-robert-pattinsons-batman-into-his-dc-universe-upsetting-matt-reeves": {
+    "file": "The_Batman_director_Matt_Reeves_reportedly_had_ten.mp3",
+    "hash": "7b9eed7401d868fe0c75317c6ee5fe9c9417b4c86bb1ef04fc339566b9940de5"
+  },
   "https://www.ign.com/articles/excitement-builds-for-hollow-knight-silksong-news-ahead-of-cherry-time-special-presentation": {
     "file": "Hollow_Knight_Silksong_developer_Team_Cherry_is_se.mp3",
     "hash": "53d8a7fd96533866a441d9ae545ab9f88d9b7fbaa35ae38b5c5084abbdc089c4"
@@ -6014,6 +6106,10 @@
   "https://www.ign.com/articles/fable-reveals-first-look-at-bowerstones-new-map-and-its-huge": {
     "file": "The_latest_deep_dive_into_Fable_goes_over_the_retu.mp3",
     "hash": "ebc136a5a692c97a5a39d34a7457002a5e5a3a1baa9cb4e63197d557ef666aec"
+  },
+  "https://www.ign.com/articles/famed-comic-book-writer-frank-miller-dead-at-69": {
+    "file": "Frank_Miller,_the_mind_behind_legendary_comics_suc.mp3",
+    "hash": "9f8c113ca2d9b5f46739fb5c24c5d898826f413ecf28ac638247b182d0060516"
   },
   "https://www.ign.com/articles/families-who-lost-loved-ones-in-seoul-halloween-crowd-crush-call-on-activision-to-pull-real-footage-from-call-of-duty-modern-warfare-4": {
     "file": "Bereaved_families_have_called_on_Activision_to_rem.mp3",
@@ -6207,6 +6303,10 @@
     "file": "Godzilla_Minus_Zero_crushed_expectations_with_a_st.mp3",
     "hash": "dcd44118f6a7bf3541f75f910f6c8eabc2ce4505c2440ab0fdbeaf9354a0d430"
   },
+  "https://www.ign.com/articles/godzilla-x-kong-supernova-trailer-reveals-first-look-at-one-of-sam-neills-final-movies-amid-potential-spacegodzilla-teases": {
+    "file": "Legendary_Pictures_has_released_the_first_official.mp3",
+    "hash": "92571d6ad1e10d285261ed04b2aa8576a661953a766cc833d87f76e0a84dfca8"
+  },
   "https://www.ign.com/articles/gog-announces-road-rash-touch-up-new-publishing-arm": {
     "file": "GOG_is_old_enough_to_drink_in_the_UK._To_celebrate.mp3",
     "hash": "19088ded702a18ca53aa0494ec852bbb305588af797c8f0175333cfd766521d3"
@@ -6311,6 +6411,10 @@
     "file": "Rockstar_is_teaming_up_with_Panini_America_to_brin.mp3",
     "hash": "6934ccdb26d277cd79083736ae466bb58beb96a79d22169a6337ef1df1be34c9"
   },
+  "https://www.ign.com/articles/gta-6-gliding-man-conspiracy-easter-egg-firewatch-towers": {
+    "file": "There's_a_massive_GTA_6_conspiracy_that_is_sending.mp3",
+    "hash": "c0c72e4386ffb67928ee825bd89fbeeaad2e78e82d3fa13309b396ef4f2a0005"
+  },
   "https://www.ign.com/articles/gta-6-hacker-free-after-time-served-over-2022-cyber-attack": {
     "file": "The_hacker_behind_the_massive_GTA_6_leak_in_Septem.mp3",
     "hash": "3d0667d0e5dee3b816757e7ae9248d36a939d38b62ea017869da6ac8135fb84a"
@@ -6338,6 +6442,10 @@
   "https://www.ign.com/articles/gta-6-how-the-ultimate-edition-content-works": {
     "file": "Some_of_GTA_6\u2019s_Ultimate_Edition_content_can_only_.mp3",
     "hash": "94f1080125883ee42c245884f8e628d355ea0cd7628243b3e2f1bf4c37e5d98b"
+  },
+  "https://www.ign.com/articles/gta-6-inspired-app-lets-you-send-your-significant-other-on-real-life-missions": {
+    "file": "The_GTA_6_Missions_app,_built_by_developer_Jess_Yi.mp3",
+    "hash": "8131758699959786e15d18db541bb9d2bdccbda2f3b65e45e72f791d796b46d7"
   },
   "https://www.ign.com/articles/gta-6-is-a-big-success-but-some-fans-have-a-wishlist-of-quality-of-life-improvements": {
     "file": "Despite_receiving_no_shortage_of_praise_since_laun.mp3",
@@ -6407,6 +6515,10 @@
     "file": "GTA_6_will_have_a_regional_release,_which_means_ce.mp3",
     "hash": "77629c16b591d16c0871f60881336935b5d05a026b36381293c429e79ebab5ca"
   },
+  "https://www.ign.com/articles/gta-6-now-playable-without-a-console-via-samsung-smart-tvs-and-xbox-cloud-gaming": {
+    "file": "It's_no_secret_that_millions_of_players_are_neck_d.mp3",
+    "hash": "2be316e0c66886be7e43506a38c4eefa2ca9eaa541f3b20c90fa3f6185b194b7"
+  },
   "https://www.ign.com/articles/gta-6-pc-port-purge-intensifies-as-take-two-forces-7900-github-repositories-offline": {
     "file": "Rockstar_parent_company_Take_Two_has_filed_a_numbe.mp3",
     "hash": "1c3449a26425d861c8d20a5b4eb86d0867a552201639b4fc6c8846de445efe52"
@@ -6474,6 +6586,10 @@
   "https://www.ign.com/articles/gta-6-red-dead-redemption-2-same-timeline": {
     "file": "Players_have_found_lore_in_GTA_6_that_strongly_sug.mp3",
     "hash": "08f59b12da21dca36ec176dd0d6cea921687bfc1b5b5167668cc4d3b29dc37cf"
+  },
+  "https://www.ign.com/articles/gta-6-resident-evil-requiem-and-mixtape-among-60-games-on-2027-bafta-games-awards-longlist": {
+    "file": "GTA_6,_Resident_Evil_Requiem,_and_Mixtape_are_amon.mp3",
+    "hash": "78d1846664eed8b51c86ecbcec20902660e74aec9a65e1469f2d2508b44ca538"
   },
   "https://www.ign.com/articles/gta-6-shatters-streaming-records-before-it-even-launches-globally": {
     "file": "GTA_6_is_already_breaking_records,_despite_not_hav.mp3",
@@ -6586,6 +6702,10 @@
   "https://www.ign.com/articles/harry-potters-new-professor-mcgonagall-has-a-secret-tribute-to-maggie-smith-hidden-in-her-costume": {
     "file": "Janet_McTeer_says_her_McGonagall_costumes_in_HBO's.mp3",
     "hash": "87e188698b6ef1b3b6b7dc2746d4a91b9d6559f6ca25f26ae6a2fbacfe8b67a1"
+  },
+  "https://www.ign.com/articles/harry-potters-paapa-essiedu-teases-snape-refereeing-quidditch-in-hbo-series": {
+    "file": "Paapa_Essiedu_teases_whether_Snape_will_referee_Qu.mp3",
+    "hash": "c9787c1156af265b6e4865529df3c024b8e7e6d43a2aec197a33630e48b713fc"
   },
   "https://www.ign.com/articles/hbos-harry-potter-series-finds-its-sorting-hat-fat-lady-and-ghosts": {
     "file": "Just_in_time_for_Halloween,_HBO_has_revealed_its_c.mp3",
@@ -6879,6 +6999,10 @@
     "file": "Johnny_Depp_is_open_to_playing_Jack_Sparrow_again_.mp3",
     "hash": "5b229c2e69afeb84f014dea5d730aee5e285259161754dcaa13841aa2a3841c6"
   },
+  "https://www.ign.com/articles/jordan-peeles-next-movie-is-finally-preparing-to-enter-production-after-years-of-delays": {
+    "file": "Jordan_Peele's_next_movie_is_finally_preparing_to_.mp3",
+    "hash": "19788d915aa7356376b9891f9069698e1b25131e62b1e32ad227312aa2aaeb80"
+  },
   "https://www.ign.com/articles/judge-denies-motion-to-dismiss-ram-price-fixing-lawsuit": {
     "file": "Even_if_you've_been_under_a_rock_all_year,_it's_ha.mp3",
     "hash": "91b8572b3ac263506578e1f7e8f4fb48299ddab165ffcd5290f7da9010028408"
@@ -6995,6 +7119,10 @@
     "file": "Nintendo_has_teased_a_new_LEGO_Yoshi_set_in_a_post.mp3",
     "hash": "06958a6cd28ff85fb5c7c9d3ed1b10477084e23d66ca5dda609cc5d0818d3edb"
   },
+  "https://www.ign.com/articles/leon-kennedy-lucia-caminos-enter-pornhubs-top-10-most-searched-video-game-characters-of-2026": {
+    "file": "Leon_Kennedy_has_officially_made_his_way_into_the_.mp3",
+    "hash": "834c927bb3719299fccd59446d4bf73a7eece92448e1b99325b2ebc179fe7ed9"
+  },
   "https://www.ign.com/articles/leonardo-dicaprio-and-joaquin-phoenix-were-offered-the-role-of-the-joker-in-the-dark-knight-but-turned-it-down": {
     "file": "Leonardo_DiCaprio_and_Joaquin_Phoenix_were_both_of.mp3",
     "hash": "ec6e22ef54c42a86b9069dc8b37f65cecccc8386dfdb236cea0953722cc66472"
@@ -7038,6 +7166,10 @@
   "https://www.ign.com/articles/magic-the-gathering-head-designer-says-no-more-star-trek-sets": {
     "file": "Magic_The_Gathering_Star_Trek_is_just_a_couple_wee.mp3",
     "hash": "799c17d2e8cd205487a088f18452c97476dd8cf4b77afde664dc83cfd5d2f54f"
+  },
+  "https://www.ign.com/articles/magic-the-gathering-is-getting-a-star-wars-crossover-in-2027": {
+    "file": "Magic_The_Gathering_has_been_going_hard_with_its_c.mp3",
+    "hash": "a732b426751261e3a96036b76ea3be0716c88565b69b3a13b3f321f8639f4bbf"
   },
   "https://www.ign.com/articles/magic-the-gathering-reality-fracture-commander-deck-is-among-the-most-powerful-weve-ever-released-according-to-wotc": {
     "file": "Magic's_newest_Commander_precon,_Multiverse_Reforg.mp3",
@@ -7094,6 +7226,10 @@
   "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak": {
     "file": "A_report_from_Bloomberg_suggests_the_debut_trailer.mp3",
     "hash": "1dfba37e8baccb8df18a8273c920396bcc0f9183b6c69221e3507f8c4106a252"
+  },
+  "https://www.ign.com/articles/marvels-nova-movie-finds-its-director-in-michael-waldron": {
+    "file": "Marvel_Studios_has_confirmed_Loki_and_Doctor_Stran.mp3",
+    "hash": "c5dfdbe7fd588d765624a6b3c08cc7ceaffb1fd6f247bd53c10f87ceb64285a6"
   },
   "https://www.ign.com/articles/marvels-wolverine-update-adds-expanded-combat-options-new-suit-nightmare-trials-and-more": {
     "file": "Marvel's_Wolverine_just_got_a_free_new_update,_rev.mp3",
@@ -7218,6 +7354,10 @@
   "https://www.ign.com/articles/neuralink-participant-showcases-what-its-like-to-play-gta-6-with-his-mind": {
     "file": "A_Neuralink_participant_has_shared_a_video_showcas.mp3",
     "hash": "952b0d0cbcf03f00596cf1c721ef349fcc072f83baca28ab289c75c3da19ede4"
+  },
+  "https://www.ign.com/articles/new-avengers-doomsday-figure-reveals-the-name-of-doctor-dooms-green-latverian-witch": {
+    "file": "Hot_Toys_has_showcased_a_new_batch_of_Avengers_Doo.mp3",
+    "hash": "e91a989c94c5f6830078ae9a3a178cdac52df3df2b9ad4fab5ec97b517db258c"
   },
   "https://www.ign.com/articles/new-avengers-doomsday-posters-reveal-key-characters-and-tease-thors-odinforce": {
     "file": "Marvel_has_revealed_a_massive_lineup_of_new_poster.mp3",
@@ -7367,6 +7507,10 @@
     "file": "GTA_6's_headphones_mechanic_was_originally_planned.mp3",
     "hash": "38a399a5b9434bceb7a025291decc3b4876483b210b93747317c5e531b791bf7"
   },
+  "https://www.ign.com/articles/one-of-the-weirdest-games-of-the-last-six-years-is-coming-to-apple-arcade": {
+    "file": "Bugsnax_is_heading_to_Apple_Arcade_as_Bugsnax+_on_.mp3",
+    "hash": "e5cc0f271ae463c5de5676cfa6ce6b93aa2b20a26d05162fad4fd8b484356f73"
+  },
   "https://www.ign.com/articles/openai-boss-sam-altman-addresses-backlash-after-saying-it-was-terrible-for-people-to-have-ram-in-their-pcs": {
     "file": "OpenAI_boss_Sam_Altman_has_addressed_the_backlash_.mp3",
     "hash": "b7902f8cc8877de15204ddcf2039349fa05fa088a0889c09da63f94d06751d56"
@@ -7470,6 +7614,10 @@
   "https://www.ign.com/articles/playstation-channels-90s-transparent-trend-with-new-prism-collection-of-dualsense-controllers-and-ps5-covers": {
     "file": "PlayStation_is_bringing_back_the_'90s_transparent_.mp3",
     "hash": "36ebc49656ef48b258bbcdefbdfa154be5d54428b5a3a26ad0620f9215cd989a"
+  },
+  "https://www.ign.com/articles/playstation-gives-publishers-until-december-1-2027-to-submit-orders-for-physical-game-discs": {
+    "file": "Sony_has_reportedly_given_game_developers_until_De.mp3",
+    "hash": "b41072f02b02f5168d9ddb4aca45760b276092e325c438b77ce3b62acbd14ae7"
   },
   "https://www.ign.com/articles/playstation-plus-monthly-games-for-november-2026-announced": {
     "file": "November\u2019s_lineup_of_games_on_PlayStation_Plus_has.mp3",
@@ -7951,6 +8099,10 @@
     "file": "David_Sears,_creative_director_of_South_of_Midnigh.mp3",
     "hash": "8588ef7649c520ff86444951d16fd4a1e8463cb475e7ed1853de10561882b2e0"
   },
+  "https://www.ign.com/articles/south-of-midnight-gets-tv-series-produced-by-barack-and-michelles-obama-higher-ground-studio": {
+    "file": "South_of_Midnight_is_getting_its_very_own_TV_serie.mp3",
+    "hash": "fcd99f3a5541568b2eda60402e51432f03c5a22d5f5881c47dddf64aaa844ae5"
+  },
   "https://www.ign.com/articles/spectrum-is-offering-free-internet-upgrades-so-people-can-download-gta-6-faster": {
     "file": "Spectrum_customers_can_get_a_free_internet_upgrade.mp3",
     "hash": "ef13b5cac89a157c6f2b79c04daf50498fa521bf36b1f9c68fefb46eb8f658c6"
@@ -8066,6 +8218,10 @@
   "https://www.ign.com/articles/the-avatar-seven-havens-season-1-blu-ray-where-to-buy": {
     "file": "item_016.mp3",
     "hash": "2a6cf7bc146038e0fa6a0c91f349b11980877c88729aacb119ddd91662291d9c"
+  },
+  "https://www.ign.com/articles/the-batman-director-matt-reeves-signs-new-deal-with-warner-bros-following-dc-studios-tensions": {
+    "file": "Matt_Reeves_has_signed_a_new_deal_to_work_with_War.mp3",
+    "hash": "a5b35fce2a80a118393a981650874320199ebf3015f822ca2a2ba10e38f161e6"
   },
   "https://www.ign.com/articles/the-batman-part-2-understands-bruce-waynes-psychology-in-a-way-that-hasnt-been-seen-before-robert-pattinson-says": {
     "file": "The_Batman_Part_2_star_Robert_Pattinson_has_teased.mp3",
@@ -8835,6 +8991,10 @@
     "file": "item_000.mp3",
     "hash": "52a6c3fd35655aad4889bf2d4230e7f5323bc39d60862c4d56e307573f826646"
   },
+  "https://www.rednote.com/discovery/item/6b0ad973000000002403016e?xsec_token=ABhaf-VDY0nKHw6X0-uKYpHyk3QIvdjtVZGuHXy1xSEug=": {
+    "file": "item_000.mp3",
+    "hash": "cdb13764b819881d13a2bd4facebdcb44f2705642f3adf64e74077ca2e2f43f0"
+  },
   "https://www.rednote.com/discovery/item/6b0cf0680000000023012975?xsec_token=ABN-N01wnukUcbTX_1bcnytI9OCP4RQ44SMIATiS0esrg=": {
     "file": "item_011.mp3",
     "hash": "e4b84ffd4b351f93ce1f8f455eb313f2570b05a967229e95965679dc4fcd3e9f"
@@ -9291,9 +9451,17 @@
     "file": "item_016.mp3",
     "hash": "f4ec2cae5f63fb19d875a21bbc01e1d5765891962999f68b6851377daabfe677"
   },
+  "https://x.com/5n2kUmjf8JCwC7l/status/2120918338088120802": {
+    "file": "item_001.mp3",
+    "hash": "ed053ac9cdf5083675ccc97c9aea099f6848c481313b40ab61817f97c448ee4e"
+  },
   "https://x.com/5sen5sen/status/2062536074380124583": {
     "file": "item_041.mp3",
     "hash": "a11196786b7479489d766aeb297a2bbcfd5bf5de3feec9a22384e08e37f95416"
+  },
+  "https://x.com/6573706D/status/2077667845207634308": {
+    "file": "item_032.mp3",
+    "hash": "98de1d0870eb2c64e3a510d9e10747813d52f89062420da85893aa10d3e6259b"
   },
   "https://x.com/6573706D/status/2113198905622225114": {
     "file": "item_042.mp3",
@@ -9358,6 +9526,10 @@
   "https://x.com/9aidenf/status/2118553156091256953": {
     "file": "item_047.mp3",
     "hash": "2c5c4195d34a2f0c856e2d089693c32fba8ef58b3eac273a321ab61230c1d0a2"
+  },
+  "https://x.com/9gakirai_/status/2129958772408025487": {
+    "file": "item_049.mp3",
+    "hash": "3c03f3772649d8a680636ebb791a37ac6cf57adfb2df9d903c5cedac56388a6c"
   },
   "https://x.com/A3_w_jh/status/2127749373157376343": {
     "file": "item_012.mp3",
@@ -9963,6 +10135,10 @@
     "file": "item_020.mp3",
     "hash": "93e8d4183952775ae72e063a70128aa4e0c5686effac34dabfadf37d65c54e12"
   },
+  "https://x.com/Inaya_030/status/2130287086964224449": {
+    "file": "item_045.mp3",
+    "hash": "4800a818ef017fbd9132afea02afdb4c681e4aa5a81e366cf3939c055bd2b528"
+  },
   "https://x.com/Indol_5/status/2115276915976339756": {
     "file": "item_027.mp3",
     "hash": "24a855449cbc48a27c8ba9097c50da4835edfdeeb2917e1fc4ec3f74176cac16"
@@ -10507,6 +10683,10 @@
     "file": "item_030.mp3",
     "hash": "dacff99e8d0d5722aebdbb5beff479b7aedba2edb83a34f02c01abc2f8736724"
   },
+  "https://x.com/Oox3O/status/2130333816166498540": {
+    "file": "item_021.mp3",
+    "hash": "101390ee9cbfcf724e6d30321d2e5c9b2a41a5ae01da729ff830330f35283431"
+  },
   "https://x.com/Oqidjse/status/2124483995786502190": {
     "file": "item_025.mp3",
     "hash": "e0ef45f7aff6094a3b795ad94b2ecc9ca9e633d211010ca3faa1b81b10b7ea1e"
@@ -10622,6 +10802,10 @@
   "https://x.com/Ringo5201314/status/2109586488203919453": {
     "file": "item_009.mp3",
     "hash": "08003585e486c55d29bcf3642146ec695b7377212bc91cd4fcf4280d767b2e5a"
+  },
+  "https://x.com/Ringochan_TxT/status/2130230653652439050": {
+    "file": "item_040.mp3",
+    "hash": "5d904e9021c908c906c769f367c3db17b95d9dad0cf04dd4ae4c73a896048861"
   },
   "https://x.com/Rm728104/status/2129191925307912197": {
     "file": "item_043.mp3",
@@ -10902,6 +11086,10 @@
   "https://x.com/Touka127430/status/2126825349879361701": {
     "file": "item_045.mp3",
     "hash": "c4167a107d8ffb83ba8e8460564b8d55415313c85008b969941ca3076bdc3d8a"
+  },
+  "https://x.com/Touka127430/status/2129936348639580610": {
+    "file": "item_038.mp3",
+    "hash": "ebf5b2bf285c030a9eb726c8de85d15e4c80a19999efb7cc7e57635eba4fca46"
   },
   "https://x.com/Trico2000117/status/2129242364577521704": {
     "file": "item_024.mp3",
@@ -11515,6 +11703,14 @@
     "file": "item_022.mp3",
     "hash": "468e4b68214a84f293aa9c4d078712b832cfee46f74621226c9bb4ddf10857c4"
   },
+  "https://x.com/asahibetsu/status/2129393857637040148": {
+    "file": "item_003.mp3",
+    "hash": "5031d94b119dd7717950f559982593323144f1e0420b8e9cceb49f373bbf8030"
+  },
+  "https://x.com/asahibetsu/status/2129710468877205570": {
+    "file": "item_013.mp3",
+    "hash": "928e5284c9d29232d54a2ed5f54490668ac3f3ebd56140a53f9afd8594c41629"
+  },
   "https://x.com/asukart00works/status/2117771255407693925": {
     "file": "item_015.mp3",
     "hash": "1674cb4dfdfc59713bbd766519aec8da24ef8c01e7a4a08daed57519fe1afb27"
@@ -11606,6 +11802,18 @@
   "https://x.com/bddd777/status/2128765456278519818": {
     "file": "item_009.mp3",
     "hash": "b1b5c7ce53c63ca0e0e658ceba8826316e1103dc28bbda5668150b5d35ddf233"
+  },
+  "https://x.com/bell_raindrop/status/2098073984298545252": {
+    "file": "item_041.mp3",
+    "hash": "77170f06d56fd4ccb394c3a1b8b55fbbbb5272b650cb71416fc4ba855f221cbd"
+  },
+  "https://x.com/bell_raindrop/status/2115474678525706720": {
+    "file": "item_043.mp3",
+    "hash": "ce831be5f906607a0bcd9dd4d222907a35af92477f275200531d7f1dbc647921"
+  },
+  "https://x.com/bell_raindrop/status/2130299428032622799": {
+    "file": "item_039.mp3",
+    "hash": "3b5acd43efd9934e8079710e1161c6bb848de7eaadfeb740488a2af587a82618"
   },
   "https://x.com/beloved_quails/status/2114793424935149681": {
     "file": "item_025.mp3",
@@ -11819,6 +12027,10 @@
     "file": "item_012.mp3",
     "hash": "3ade8fbd673d260eb92823cd667e0e3b7407d53ebff9d40b238c26505ee104ac"
   },
+  "https://x.com/cra2y_sanai/status/2130264891957367293": {
+    "file": "item_037.mp3",
+    "hash": "972dc5d24d6f794004a031fff1cba4eb5a3b33e971008b4044d748e651beb93a"
+  },
   "https://x.com/creepy_himecchi/status/2128239071852113951": {
     "file": "item_024.mp3",
     "hash": "b7248c12301254bf344c85669d56b6402ada43276dea2bf3829207efa7d812d6"
@@ -12022,6 +12234,10 @@
   "https://x.com/ekcl93/status/2117213712666997041": {
     "file": "item_005.mp3",
     "hash": "b291e0571da9b769f69f2cb57a5a5f12cd6e9e915452c3bb30fe78e27146627f"
+  },
+  "https://x.com/emnide/status/2104608599678894368": {
+    "file": "item_019.mp3",
+    "hash": "3fc8144eba2e076c52cb32999a8d94a55bb8f4fc0b29a25c7981b3a7e77996e5"
   },
   "https://x.com/ena33333333/status/2010752106354139258": {
     "file": "item_022.mp3",
@@ -12455,6 +12671,10 @@
     "file": "item_022.mp3",
     "hash": "afecc4c4a2e49b4baf82fc71b591a1926bccb528c634b86b1c34277d0a548f19"
   },
+  "https://x.com/he_be_/status/2116878565983822335": {
+    "file": "item_022.mp3",
+    "hash": "dcbd55ce324a883ec6e60b00f945b862102353038cb50ce85511bae35da0d250"
+  },
   "https://x.com/hibi_300/status/2115775822497976734": {
     "file": "item_001.mp3",
     "hash": "804833a400572d09b9c59ca401bd3c617cd3b20732d9b030df8dbd212e034af4"
@@ -12554,6 +12774,10 @@
   "https://x.com/i_love__lesbian/status/2121901223502901280": {
     "file": "item_002.mp3",
     "hash": "4e11507c256e2d3bfc0b7068e2e9f14d0140b2e74cf49cb8549950caacb6e754"
+  },
+  "https://x.com/i_love__lesbian/status/2130243694288896156": {
+    "file": "item_044.mp3",
+    "hash": "abd3aa90095f94986e13a039a171c3793b0f44897d5bbd1f7c2f3d458fdd0ff4"
   },
   "https://x.com/icesky11/status/2124012746710917238": {
     "file": "item_016.mp3",
@@ -12815,6 +13039,14 @@
     "file": "item_035.mp3",
     "hash": "5cd957cc5fff216e82b4fb2d3e5ea6deeb4ddc9a0fdb82a1a3092c99d4ed9297"
   },
+  "https://x.com/kaguras_art/status/2129909852549857397": {
+    "file": "item_007.mp3",
+    "hash": "2ec7de8c7ce03974d9f091039b9ccb11f910da040f716ccae2868fc9f9ef6c96"
+  },
+  "https://x.com/kaguras_art/status/2129910141348708579": {
+    "file": "item_008.mp3",
+    "hash": "5ab517246b32d749e99394d3909183807912db4cf9814657c962c814d64f9a77"
+  },
   "https://x.com/kaguras_art/status/2130183049086140661": {
     "file": "item_005.mp3",
     "hash": "a6274723138587211a8e72fe79411bbc0248b1c5f06338e451aadb5690cf4f84"
@@ -12974,6 +13206,14 @@
   "https://x.com/kndrcs/status/2117206669222650112": {
     "file": "item_027.mp3",
     "hash": "56d48cd1cf1364d3c8bfc17c02f2a3c1f3951004bff86b109245756732774cc1"
+  },
+  "https://x.com/knnpsuu/status/2130355940235088290": {
+    "file": "item_004.mp3",
+    "hash": "d0ed77d3c78f3fa2cb26e8dd7fc14177ff8b799c4f98aaac7675dec9bbef81d1"
+  },
+  "https://x.com/knntw66/status/2129941441619362057": {
+    "file": "item_033.mp3",
+    "hash": "bc36118f403090b3cf63270ae2768fa8598cfc973a810a819552cb5b6742ef3f"
   },
   "https://x.com/knzm_ing/status/2121424656309932221": {
     "file": "item_025.mp3",
@@ -13287,6 +13527,10 @@
     "file": "item_009.mp3",
     "hash": "335ff44a64bd099b2f196e83c8c328ba6a56d2e137ad03c49dd2944ae6e54841"
   },
+  "https://x.com/mat_cha_13/status/2117948083049046118": {
+    "file": "item_020.mp3",
+    "hash": "e7a549b07381628a0a8c48bfeac2b3d2a442263d9c53c926b0d547b4a8c200ec"
+  },
   "https://x.com/matsu_er/status/2117667213096427633": {
     "file": "item_019.mp3",
     "hash": "3e0455d6f49c4a6725a8a896fad8def2208186bfb249146029da72ca084ae81a"
@@ -13299,9 +13543,17 @@
     "file": "item_004.mp3",
     "hash": "966766b99c8db0102bdd57cddefface7205d16a7ccf56dc54e76fb2c35176df2"
   },
+  "https://x.com/mazu1kan/status/2128711465028948031": {
+    "file": "item_036.mp3",
+    "hash": "716672e09ee6648d01681d5b9801172fb9b8889705d2a1c5c0dd2934ea3083f2"
+  },
   "https://x.com/mckeshi/status/2128079979359453355": {
     "file": "item_007.mp3",
     "hash": "e5d20b1ae6795f12fb9dc9ba888b0ebee9c85fc4f561fb0dc2e0e09487b9c46e"
+  },
+  "https://x.com/meito_i1201i/status/2124418881871884474": {
+    "file": "item_017.mp3",
+    "hash": "976b86dd5e69303c564e349c86b0fc5341584d69a2addf5a65dc2bee7dba9289"
   },
   "https://x.com/mekajiki_meki/status/2123732027904229415": {
     "file": "item_006.mp3",
@@ -13310,6 +13562,10 @@
   "https://x.com/mekkeeyy/status/1125808400875565056": {
     "file": "item_002.mp3",
     "hash": "b6f2db6c1c9fd98c5081c0aea04756e2e21fa48eda27218819712ca5325e3a25"
+  },
+  "https://x.com/melduaa/status/2130285815859396770": {
+    "file": "item_018.mp3",
+    "hash": "ec91c102150a06011cc2438e5542d81281dd08c291036f49aeb92e6280e2b1e0"
   },
   "https://x.com/memedsue/status/2123764250753831070": {
     "file": "item_017.mp3",
@@ -13639,6 +13895,10 @@
     "file": "item_026.mp3",
     "hash": "de30be875492e370abdcfbf25792e2643245a9076da3c6b4afe08b33a0415cc0"
   },
+  "https://x.com/mslil7/status/2130240216686579748": {
+    "file": "item_015.mp3",
+    "hash": "f380db8bfc801c46afc0baf49c87b188b1cd74661e9e10c464662deee451bd28"
+  },
   "https://x.com/mtsk1743/status/2123266370095775795": {
     "file": "item_016.mp3",
     "hash": "b2953c42ccfecfd73ede2da52e82b70a181f2b16503ddb604087a4868e8b48f9"
@@ -13710,6 +13970,10 @@
   "https://x.com/n48_or/status/2127360405169385631": {
     "file": "item_043.mp3",
     "hash": "af11255b060bc6309ced9ffa484f2505551e62ace1fab9a39e5c332addf42ec6"
+  },
+  "https://x.com/n_a_i_neko/status/1756284237454733741": {
+    "file": "item_012.mp3",
+    "hash": "c2b9b7edef63b3071422a5e2061667daa9bf7c90254fb2e1848de66a6b09aec7"
   },
   "https://x.com/na991211/status/2122110055588016282": {
     "file": "item_001.mp3",
@@ -14107,6 +14371,10 @@
     "file": "item_016.mp3",
     "hash": "8a9330abe65e8c3468d28d13dc32f4d7292649058aaf997e9a220f17003d57b8"
   },
+  "https://x.com/owlweeb_/status/2129329188372959373": {
+    "file": "item_035.mp3",
+    "hash": "24b2b66921f6d48f05ed4a515694b61b3318f3fbe6cf1dd1d0199a0475d336a2"
+  },
   "https://x.com/oya99_uma/status/2115835567271539012": {
     "file": "item_017.mp3",
     "hash": "82d8c4e7c42d2dcddb02734add947aab734823958f76b37dc5a432b3d4e062a0"
@@ -14266,6 +14534,10 @@
   "https://x.com/punicchi1/status/2125881599355236500": {
     "file": "item_006.mp3",
     "hash": "549c6ca8851e6522ad4adb2baace314c6ed891caba6f8af90b994f83ad5b5b15"
+  },
+  "https://x.com/puniccoci/status/2130240725166244257": {
+    "file": "item_024.mp3",
+    "hash": "ca8280526e7215b466442923f7867262a4dae8ff2b8c3be25f70d066ef32ef32"
   },
   "https://x.com/pupgutty/status/2120728891761570157": {
     "file": "item_014.mp3",
@@ -14707,6 +14979,10 @@
     "file": "item_015.mp3",
     "hash": "24355f608850627cd0f6d027d4ea77526e8bb49fa86224e4854b1cf89f88bd7c"
   },
+  "https://x.com/shineko27mm/status/2130316485356822689": {
+    "file": "item_010.mp3",
+    "hash": "c08526a0a8692704aabbcc60213b78f4c79298c953153df3c6258f0381e2968a"
+  },
   "https://x.com/shinumerus/status/2124070714743402878": {
     "file": "item_042.mp3",
     "hash": "aabd5c8fbd532f5f221221590402f0b9a7fc2695d637b2a0d92b0df68ad69bba"
@@ -14719,9 +14995,25 @@
     "file": "item_009.mp3",
     "hash": "c6d2f21d809fc4596bbf092e0576bad0d564c39cc82d66bcda6e900985dfacda"
   },
+  "https://x.com/shirayukiyukiyu/status/2125065737580708284": {
+    "file": "item_029.mp3",
+    "hash": "25581c90592a3f61a0b0639bee606ffcfbce93fee65c132e03d8500aa4e7503e"
+  },
   "https://x.com/shirayukiyukiyu/status/2127060805879468065": {
     "file": "item_011.mp3",
     "hash": "823b113645b386ce1a9c14aaba8caa39f7a0015b2409a7ca0e66d646ccf45f22"
+  },
+  "https://x.com/shirayukiyukiyu/status/2127415985024225297": {
+    "file": "item_030.mp3",
+    "hash": "2341c07a22852bd1fd01240c895a3d214b6c399eda852892e637721c02ea2abc"
+  },
+  "https://x.com/shirayukiyukiyu/status/2127766843939336232": {
+    "file": "item_031.mp3",
+    "hash": "c8a189e49c84a77d72c0f7ca5895250df8701000e779d13fffb7dcb9bc394f18"
+  },
+  "https://x.com/shirayukiyukiyu/status/2128402243363762433": {
+    "file": "item_028.mp3",
+    "hash": "e42d59efe878339fcd5d6d6dc776b5472240456601333e221eaddb58468be55a"
   },
   "https://x.com/shirayukiyukiyu/status/2128874416398565596": {
     "file": "item_007.mp3",
@@ -14863,6 +15155,10 @@
     "file": "item_000.mp3",
     "hash": "69d2a37f2e4176dfe9416233fa1101d2fdc5978da80ed447a5721c04795b2d58"
   },
+  "https://x.com/stop13179341968/status/2130292180854231425": {
+    "file": "item_026.mp3",
+    "hash": "cd6a30aefd79d34933a00e7289ff459f3b56f37c0b11049ca62d5b99dd5eee34"
+  },
   "https://x.com/storijuna/status/2121992567114133683": {
     "file": "item_005.mp3",
     "hash": "2470a1a1e438e44393b126233b8c6acf0ff61485513b12f466e8eb5c4fc065c5"
@@ -14954,6 +15250,10 @@
   "https://x.com/tamahuku_0911/status/2124111332760854832": {
     "file": "item_040.mp3",
     "hash": "cac624fc2631dda801001642e9c108a60b0e3ac7dba96d34ca38510dadeab0ef"
+  },
+  "https://x.com/tamam0mo/status/2129824291483230445": {
+    "file": "item_014.mp3",
+    "hash": "cf1f712318d3e28c8ee49a75e8fbfe05eefe56116773f1cdd3f18f7b3285821a"
   },
   "https://x.com/tamaru0225/status/2123168747867533590": {
     "file": "item_008.mp3",
