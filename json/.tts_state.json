@@ -3195,6 +3195,10 @@
     "file": "item_005.mp3",
     "hash": "dd032a49cbf54f329f6bf360455cc1f0b430b414a9a7c21542861df7df5582bb"
   },
+  "https://i.pximg.net/img-original/img/2026/12/12/19/56/21/153151091_p0.jpg": {
+    "file": "item_002.mp3",
+    "hash": "b1870e3613b9da9bf482032575ab41c6a767d6e7378b1c2c3a2b0f22a4abe8ed"
+  },
   "https://i.pximg.net/img-original/img/2026/12/12/22/38/38/153159572_p0.png": {
     "file": "item_049.mp3",
     "hash": "20ef3cee4bdc5cddde9afc21778793b559373e3f7cfc1f647f91cb913efab89e"
@@ -3350,6 +3354,10 @@
   "https://i.pximg.net/img-original/img/2026/12/17/21/24/44/153352735_p0.png": {
     "file": "item_012.mp3",
     "hash": "53e7491d8a6a475ec2c857c7c14e6204b153b739af897aa0956a7fd4e8b62502"
+  },
+  "https://i.pximg.net/img-original/img/2026/12/18/02/24/25/153365001_p0.jpg": {
+    "file": "item_000.mp3",
+    "hash": "7335648616e1cf7d8466bcd7f30730d666ff1ae3f0956cb99a42aef1b9538be8"
   },
   "https://icejiangyusky.lofter.com/post/1d7497b1_3f94b937b": {
     "file": "item_006.mp3",
@@ -6677,7 +6685,7 @@
   },
   "https://www.ign.com/articles/avengers-secret-wars-reportedly-secures-imax-exclusivity-for-december-2027": {
     "file": "Dune_Part_3_has_Imax_exclusivity_ahead_of_Avengers.mp3",
-    "hash": "fc5e26b6d6ed72b1ccd274472d68f31738df91e9051cc84165d86b2beb6d035c"
+    "hash": "d41fef723c2839f7926fdb8501fbda1b70cc5dbff6d01dce6c6c0ee3ef29241e"
   },
   "https://www.ign.com/articles/avengers-secret-wars-will-be-a-different-genre-to-doomsday-and-unlike-anything-else-youve-ever-seen-marvel-says": {
     "file": "Excited_for_Avengers_Doomsday_Well,_Marvel_has_alr.mp3",
@@ -7025,7 +7033,7 @@
   },
   "https://www.ign.com/articles/china-bans-gta-6-livestreaming": {
     "file": "China_bans_plenty_of_games,_but_players_often_find.mp3",
-    "hash": "30959840f5e63b4ec4344d1bd805ca5e2535d47d5eee68fd1a1e159ed3750737"
+    "hash": "b6bb3f85bb504c5755445278f4a23812c69505fb57f1deb6bddf1c30ea25b708"
   },
   "https://www.ign.com/articles/chris-pratt-says-he-would-love-james-gunn-to-return-for-guardians-of-the-galaxy-vol-4-after-leaving-dc": {
     "file": "Chris_Pratt_said_he_would_love_to_reunite_with_Jam.mp3",
@@ -7053,7 +7061,7 @@
   },
   "https://www.ign.com/articles/clair-obscur-the-game-awards-sequel-tease": {
     "file": "Sandfall_Interactive_teased_one_big_sendoff,_a_fin.mp3",
-    "hash": "59a43828e06bd7714715299320b4a9f3f44101629c9f96b43ac4f3e7478bd525"
+    "hash": "1de511e36a2a2f700271ab83f9f95382ef6033e0986f4d6f90ddeddc3857e641"
   },
   "https://www.ign.com/articles/clayface-comes-in-second-to-you-can-see-everything-at-the-domestic-box-office-on-halloween-weekend": {
     "file": "Clayface_has_come_in_second_at_the_domestic_box_of.mp3",
@@ -7706,6 +7714,10 @@
   "https://www.ign.com/articles/grand-theft-auto-6-lucia-actress-finally-revealed-and-yes-its-who-you-probably-suspected": {
     "file": "On_the_eve_of_launching_GTA_6,_we_finally_now_know.mp3",
     "hash": "e67b9abc6567ff01cadb3a73b1cc87ee42d3ea3f7384ff1afe81d1d6ee4501b7"
+  },
+  "https://www.ign.com/articles/grand-theft-auto-6-panini-trading-cards-where-to-buy": {
+    "file": "Preorders_for_the_official_GTA_6_Sports_Trading_Ca.mp3",
+    "hash": "83ecf3b3837a2aaec9254a5c0f8c8c062b4b2d861be2175e45b688a52cb1d368"
   },
   "https://www.ign.com/articles/grand-theft-auto-vi-the-original-score-where-to-buy": {
     "file": "Grand_Theft_Auto_VI_The_Original_Score_is_a_three_.mp3",
@@ -9111,6 +9123,10 @@
     "file": "During_a_recent_appearance_at_a_book_festival,_Out.mp3",
     "hash": "607703ef07ed6ecb1a2e00cd3e5ec642a5ebcb2624cecbe9bcd17b0c77caa49b"
   },
+  "https://www.ign.com/articles/outlast-movie-in-the-works-from-neon-jt-petty-to-write-script": {
+    "file": "A_live_action_Outlast_movie_is_in_the_works_from_N.mp3",
+    "hash": "df4d35480806b11edd0d57cdb0e7d29cf199a4bfa5a4d9c4ce4a165713bb6746"
+  },
   "https://www.ign.com/articles/over-half-of-gta-6-watch-time-came-from-viewers-under-25-years-old": {
     "file": "The_bulk_of_fans_watching_streams_of_GTA_6_are_und.mp3",
     "hash": "14c99c2f10c0bce7e140267235d0be4ef022244baeddcb5e9cd6e07bef41dfb7"
@@ -9130,6 +9146,10 @@
   "https://www.ign.com/articles/path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-gear-games-is-already-supporting-it-with-a-long-list-of-fixes": {
     "file": "Path_of_Exile_2_finally_had_its_full_launch_on_Dec.mp3",
     "hash": "c64a9a7ffe5020e4f10c1239c601402fe51aca2419f1851e6bdd76d6fb968213"
+  },
+  "https://www.ign.com/articles/path-of-exile-2-patch-should-make-your-armies-much-less-expensive": {
+    "file": "Path_of_Exile_2_is_fresh_off_of_a_monumental_launc.mp3",
+    "hash": "c89f6c2f84f8b4b4a7286db7e07bdaf50d1e269fa600f7924609c3694121c130"
   },
   "https://www.ign.com/articles/path-of-exile-2-players-are-realizing-theyll-have-to-play-a-long-campaign-over-and-over": {
     "file": "After_two_years_of_early_access,_Path_of_Exile_2_i.mp3",
@@ -9322,6 +9342,10 @@
   "https://www.ign.com/articles/ps5-workaround-weather-gta-6": {
     "file": "Rockstar_recently_dropped_the_first_post_launch_pa.mp3",
     "hash": "229bdf1a87ca7471ae051c57f2ec422c9e62737c0d1262f8a68cc2178137bfa9"
+  },
+  "https://www.ign.com/articles/ps6-not-planned-for-a-while": {
+    "file": "When_will_PS6_come_out_It_sounds_like_it_could_be_.mp3",
+    "hash": "43fb5620b09ddf86e936e59f83ff2c7a34864842f6e2d167acbde76fbde998f8"
   },
   "https://www.ign.com/articles/pubg-battlegrounds-k-pop-girl-group-collab": {
     "file": "K_pop_girl_group_IVE_is_bringing_its_hit_song_Love.mp3",
@@ -10289,7 +10313,7 @@
   },
   "https://www.ign.com/articles/wall-street-analyst-fears-avengers-doomsdays-reception-may-damage-performance-of-future-mcu-projects": {
     "file": "Avengers_Doomsday's_negative_critical_reception_ha.mp3",
-    "hash": "1dd4f8f9dd6ca90dca68b5b0944dc39480195ef9c481d0542405458537499fec"
+    "hash": "d55b3ffdbe1471fc61a782cd31461f0830703f2e7d97b3d81dad07714102b326"
   },
   "https://www.ign.com/articles/walmart-meta-muse-ai-agent-shop-for-you-during-black-friday": {
     "file": "item_009.mp3",
@@ -12551,6 +12575,10 @@
     "file": "item_034.mp3",
     "hash": "debca7baf9e5c950a745d3bdf03dfcd5abbd947159b38dee1a6f731d436b0765"
   },
+  "https://x.com/Lom0612/status/2121541649499337050": {
+    "file": "item_005.mp3",
+    "hash": "8cbd66daf8dbf6de90654703b5fb282ab75a5594e1539a190d11456f90734640"
+  },
   "https://x.com/LoveBaiQi0729/status/2125272902815867257": {
     "file": "item_039.mp3",
     "hash": "9b024e038fa918a6a61a47cad1589f45405898e052febe910f7fab83fc51403c"
@@ -12878,6 +12906,10 @@
   "https://x.com/Par_Sato/status/2129249974286528766": {
     "file": "item_021.mp3",
     "hash": "b71a72650c0fc7d25249300d3842bf26582205de54e9b37c0407de71f0504f84"
+  },
+  "https://x.com/Pierre_shimaru/status/2132768698184482990": {
+    "file": "item_003.mp3",
+    "hash": "6f1f5ae0c7d685a9904d0e971b4fd7abcb6b652fd2584e21937a8948fd221fe6"
   },
   "https://x.com/PinkBlueKe/status/2078758548805410908": {
     "file": "item_015.mp3",
@@ -13422,6 +13454,10 @@
   "https://x.com/VlVSlES/status/2117096011277676731": {
     "file": "item_013_1.mp3",
     "hash": "fb7f19fcd38629170c7cce63658a352230fe549a730af9efce84a8fbb5b7b94a"
+  },
+  "https://x.com/Vogel_Weiss/status/2133451440534507739": {
+    "file": "item_001.mp3",
+    "hash": "2e895a46f3aca57ac87f79bd4bb5ac37ced56bf3dd42300469daffcc509d78d4"
   },
   "https://x.com/Volcanogulu/status/2125246826236494084": {
     "file": "item_021.mp3",
@@ -14624,7 +14660,7 @@
     "hash": "ff2a85c3c670781fed0be63a928eaa324186f2add66984859c45e8509d38ced3"
   },
   "https://x.com/dxnsd41a1i0k22/status/2111217100962644178": {
-    "file": "item_001.mp3",
+    "file": "item_007.mp3",
     "hash": "94354f77b2f1503eb1a566022f8530e2e0d7d73b6b1a7a2901ee663691cb96cc"
   },
   "https://x.com/e_hanazono/status/2126255871445651939": {
@@ -15202,6 +15238,10 @@
   "https://x.com/he_be_/status/2116878565983822335": {
     "file": "item_022.mp3",
     "hash": "dcbd55ce324a883ec6e60b00f945b862102353038cb50ce85511bae35da0d250"
+  },
+  "https://x.com/hehe_008_/status/2131018076330352928": {
+    "file": "item_004.mp3",
+    "hash": "09e1e19b6d9e6201a4da147d7c0a750d705e8447f4fee91da3672a9a0e15e600"
   },
   "https://x.com/hibi_300/status/2115775822497976734": {
     "file": "item_001.mp3",
@@ -16580,7 +16620,7 @@
     "hash": "899124ffc474da9e193ce153a8db50e73ea821de3bf867ea5fd094714ea45690"
   },
   "https://x.com/moocaron/status/2132926994241479167": {
-    "file": "item_038.mp3",
+    "file": "item_044.mp3",
     "hash": "6e27033b9e5d4ab5ce008ed92a069e88ec8b61aff411015515307e4b0f962c21"
   },
   "https://x.com/moon000e/status/2125711940148252980": {
