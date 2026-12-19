@@ -127,6 +127,10 @@
     "file": "item_013.mp3",
     "hash": "2c2f7cb179a32d21158f1b0fb9c0d6d0352265bf7e55a690593c52f9c1e6b262"
   },
+  "https://bsky.app/profile/did:plc:d24mzxpib3frwqpwtjt3jty3/post/3n52eidbh4k2z": {
+    "file": "item_003.mp3",
+    "hash": "f4ea1b73c2f96dd4bfafdc3f5e62d21fe82049365f6db3f191f53ef9ec57aed2"
+  },
   "https://bsky.app/profile/did:plc:el2o2qmk7q2bm6fzs2g73zyc/post/3n3j5c6l5wk2i": {
     "file": "item_005.mp3",
     "hash": "095c6a663a39bfac1644e047f231d7d3cf30c940dbf97e0f17df6b7009a368a4"
@@ -6923,6 +6927,10 @@
     "file": "Avengers_Doomsday_star_and_Captain_Carter_actor_Ha.mp3",
     "hash": "100da7de1d913852be7c38d9b38b6c46faee6f46dd51dbc2868976c40b1f61e5"
   },
+  "https://www.ign.com/articles/avengers-doomsday-stomps-spider-man-brand-new-days-record-for-biggest-opening-day-of-all-time-with-180-million": {
+    "file": "The_Marvel_Cinematic_Universe_has_continued_to_tea.mp3",
+    "hash": "657038e78ff7dada2ffb14252b8ec9e065a6910c51be34ebd78bb2423b01108d"
+  },
   "https://www.ign.com/articles/avengers-doomsday-teaser-shows-magneto-trying-to-rip-dooms-mask-off-leaves-us-with-more-questions-than-answers": {
     "file": "Avengers_Doomsday_has_a_new_TV_spot,_shown_in_the_.mp3",
     "hash": "a0b888d290972759ca18660cb347ebf9a5ba5e6527295834efb5c7fa2eab2327"
@@ -7493,7 +7501,7 @@
   },
   "https://www.ign.com/articles/denis-villeneuve-changed-chanis-role-in-dune-part-3": {
     "file": "Dune_trilogy_director_Denis_Villeneuve_has_explain.mp3",
-    "hash": "9a899d001e03254ee46fbcc8ab0c0f094a456132b28985c0995f93d46b2fa885"
+    "hash": "55c3da3553b347e696abe024f8d2dee9c3df640d336e6fac849d5b16006daf72"
   },
   "https://www.ign.com/articles/denis-villeneuve-praises-human-creativity-over-ai-prompts-almost-announces-new-bond": {
     "file": "Denis_Villeneuve_Praises_Human_Creativity_Over_AI_.mp3",
@@ -7677,7 +7685,7 @@
   },
   "https://www.ign.com/articles/epic-games-pulls-palworld-from-its-store-and-cancels-fortnite-collab-because-we-messed-something-up": {
     "file": "Epic_Games_has_pulled_Palworld_from_its_store_and_.mp3",
-    "hash": "d9b14d50336abba1c1c8f479d6dbe34835a78b1934ae6e581b2535166065a220"
+    "hash": "977e8a3d7ee698f938243c09c32890753b4fce866f697b02b0d17c8894a799d6"
   },
   "https://www.ign.com/articles/epic-reveals-drop-rate-for-fortnites-pirate-token-following-pressure-from-fans": {
     "file": "Epic_Games_has_revealed_the_drop_rate_for_Fortnite.mp3",
@@ -7769,7 +7777,7 @@
   },
   "https://www.ign.com/articles/fans-split-as-the-witcher-4-doubles-down-on-witcher-schools": {
     "file": "The_concept_of_Witcher_schools_has_been_expanded_o.mp3",
-    "hash": "653d3d171047d21fcb5ed03ffd5c0221e7f0736fca801838cd3f698554da376e"
+    "hash": "d7dae170aa1f938dad98b747acc78ba263eda77204e216470fd5caa76770c52b"
   },
   "https://www.ign.com/articles/father-arrested-after-leaving-sleeping-6-year-old-daughter-in-line-for-pokmon-cards": {
     "file": "Father_Arrested_After_Leaving_Sleeping_6_Year_Old_.mp3",
@@ -9147,6 +9155,10 @@
     "file": "Mega_Man_Dual_Override_is_launching_on_April_23,_2.mp3",
     "hash": "1d2b899c9ac1be37ebb1029d2aef0217b562ba4a683f7e8f64ba3e320d17a45c"
   },
+  "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev": {
+    "file": "The_secret_identity_of_the_developer_behind_viral_.mp3",
+    "hash": "9d8cd793a3a80cdf26b7d6a4e1518160149eeb5216d2756a2ba46d480037052e"
+  },
   "https://www.ign.com/articles/microsoft-leaks-star-wars-knights-of-the-old-republic-remake-trailer-and-screenshots-ahead-of-the-game-awards-2026": {
     "file": "Microsoft_has_reportedly_leaked_a_trailer_and_scre.mp3",
     "hash": "2e0335bd67fa961dd5b069ee44891f7fa27327fe839caa781c64c106524722ec"
@@ -9201,7 +9213,7 @@
   },
   "https://www.ign.com/articles/naruto-creator-reveals-story-details-for-new-manga-promises-2027-release": {
     "file": "Masashi_Kishimoto_has_revealed_first_story_details.mp3",
-    "hash": "9be039403fb74ca0d1e0b2b039979aff4a3a5d03ae4a0926a5786c9c6fe446b1"
+    "hash": "11c9ee2364290bed89304d1ce9f640ec41d6ab5dc03893fa60d76e134f8a6328"
   },
   "https://www.ign.com/articles/naruto-movie-closes-in-on-casting-hiroyuki-sanada-as-live-action-hiruzen-sarutobi": {
     "file": "Hiroyuki_Sanada_has_reportedly_entered_final_negot.mp3",
@@ -9281,7 +9293,7 @@
   },
   "https://www.ign.com/articles/new-sony-patent-suggests-ps6-may-go-even-harder-on-ray-tracing": {
     "file": "Sony_hasn't_announced_the_PS6_yet,_but_it_is_in_de.mp3",
-    "hash": "3b82eabc066e40fa9ed0aa697c620754b188e7029ebb6370a07911cba0e0f7b5"
+    "hash": "43cdc3129925ed3bbb0f8516e0c7179b7b922b669f45709f0092162445cf4e82"
   },
   "https://www.ign.com/articles/new-star-trek-series-in-development-for-hbo": {
     "file": "Star_Trek_is_getting_the_prestige_TV_treatment_wit.mp3",
@@ -10645,7 +10657,7 @@
   },
   "https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam": {
     "file": "Right_after_Vampire_Survivors_developer_Poncle_jus.mp3",
-    "hash": "ba726fb432629bd235ef1815453e3f4d4e9c1d4ab552802a95f40942c7feadf5"
+    "hash": "dbf1c536ae4d4a7d166f2b878e771d8abd93cda82e3ea6dea75e7700d7cebe59"
   },
   "https://www.ign.com/articles/vampire-survivors-final-update-is-upcoming-terraria-collaboration-expansion-pack-due-early-2027": {
     "file": "In_the_five_years_since_Vampire_Survivors_came_out.mp3",
@@ -12771,6 +12783,10 @@
     "file": "item_011.mp3",
     "hash": "8fb611fb5ff848aa8cd2ba96af2b7f51373a65cbde41a3688c358c7bbcb24614"
   },
+  "https://x.com/Kafkayearnatron/status/2131052422886027427": {
+    "file": "item_000.mp3",
+    "hash": "e649adec31153bcc2bf2199651b1397f73eeb813bc4ee176bac7d41b14394df4"
+  },
   "https://x.com/Kamui_kiryu/status/2128091945348247764": {
     "file": "item_010.mp3",
     "hash": "51db1b28a93ccc2f25ff177ef6d356351c3e737a38fd2975b67c5a14e7d0285f"
@@ -13118,6 +13134,10 @@
   "https://x.com/Mircalladesire/status/2084323099151941988": {
     "file": "item_007.mp3",
     "hash": "93ed0b614777ce5cb4b9799be4f2c080c22071506ebf70dadf083881b49338cb"
+  },
+  "https://x.com/MiuHaySleep/status/2134265625728209086": {
+    "file": "item_006.mp3",
+    "hash": "89b575b89deb8ff595c3c54e762ddaefb2aee76266c257a026ea414f62f57bd7"
   },
   "https://x.com/MoGu_Zaemon/status/2115066056834429018": {
     "file": "item_016.mp3",
@@ -14831,6 +14851,10 @@
     "file": "item_022.mp3",
     "hash": "8911df9a2914db3c72de45b8c3d27e2e99aa3a6b54e53694480027aee02c454f"
   },
+  "https://x.com/cellysticks/status/1788599232854684079": {
+    "file": "item_005.mp3",
+    "hash": "fc527b679268855e184e91ac5e15fa1fad2db2975fa9cd9e6be1e6dcbf70d395"
+  },
   "https://x.com/cement685/status/2131023261349933351": {
     "file": "item_048.mp3",
     "hash": "c1089a165a169b47235673a6f6cd2513bcfaf3195efd3a7f99e94df1e4f3fc82"
@@ -16210,6 +16234,10 @@
   "https://x.com/junisgud/status/2117265703816626520": {
     "file": "item_019.mp3",
     "hash": "f5bd6988ab2462508e8f9dd8578217a44b6b07fab79b306dfb708964fe1cbd4e"
+  },
+  "https://x.com/k1mm166/status/2060025337338384500": {
+    "file": "item_002.mp3",
+    "hash": "f853b00d603c14e2e43d4092f557a3a08180f705a902d8d1c8c8df63799de46c"
   },
   "https://x.com/k_y_ou_/status/2130250337605103805": {
     "file": "item_009.mp3",
@@ -19454,6 +19482,14 @@
   "https://x.com/y3kadi/status/2133277575057383610": {
     "file": "item_018.mp3",
     "hash": "4f60998c2ed86f7d241a1f0841767603105aee4fe78480b577c328bb8673fd86"
+  },
+  "https://x.com/yTmumj9ZzoBEJmQ/status/2130906652731912686": {
+    "file": "item_001.mp3",
+    "hash": "86bd38229bfda656ed28f97748165617ab5fecbff0a92acfbc45255fedea53d3"
+  },
+  "https://x.com/yTmumj9ZzoBEJmQ/status/2134170044322222304": {
+    "file": "item_004.mp3",
+    "hash": "7e1f229bd7248ee5e55fc0fec261cbc1b54c388be9b41efbb93218b5a686149e"
   },
   "https://x.com/yU_Uo__zz/status/2123403692900856223": {
     "file": "item_017.mp3",
