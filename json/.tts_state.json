@@ -239,6 +239,10 @@
     "file": "item_008.mp3",
     "hash": "c373f750a1f0d2559b7e4b6c8e335278285139118b563a53a339e4171a2148a4"
   },
+  "https://cdn.poipiku.com/011765394/013775349_DRtlxQ8BA.png?Expires=1797658391&Signature=F1y3PaAhfnMHmguzIiCKMSYCsEPhaz54qutvWSOYy9oxaaStvIIXXgDIItyaAjmVkWgQmZkDxaxZrx-h0BECTc2SYbPobr0ZWEBDe5blgmyptSSiMFc378n8TPzYYFpATxCGwOgGq077DkCb7i35CVfbEbEPmo0UXOoZJ45xpO5jKo~e8OMDr7JSUCxp7KMVImaKgCdiTjizNO1k372h3y6PMv47ovOyEHdk3sBkYkMin-~8v6tVeKFuVD0kGM8IoLKFBxetBB~EyC2-nK-FbLsiSawThOmPifcLW0nyHO3oOWvLl~ry8QhPGr17iNgbAdEptCj0FzMbdC~qifRfVg__&Key-Pair-Id=KJUZTJCQICGXU": {
+    "file": "item_016.mp3",
+    "hash": "a1f8bef0660758c94309137d35003b3f40008a29d69e792115d906dd09a79bb5"
+  },
   "https://chunyang485.lofter.com/post/205af0f9_3f95808f4": {
     "file": "item_028.mp3",
     "hash": "ca430e27d2e5f7386b15181bcefb8c03d173852e02eb6f51c3f5b5e03197009a"
@@ -811,6 +815,10 @@
     "file": "Silver_Palace_Already_Gearing_Up_For_New_Downtown_.mp3",
     "hash": "3af3bcc000bce2c9ed1c965cbea486202d6d3178c9d07739314d6ebf8fe503d8"
   },
+  "https://game8.co/articles/latest/silver-palace-gives-players-free-5-star-character-and-motive-selectors-following-launch-day-issues": {
+    "file": "Silver_Palace_Gives_Players_Free_5_Star_Character_.mp3",
+    "hash": "12ce5f64e750b03ebf6fd7db54d5f40c5245aac318382b0ae1ae85221dea454a"
+  },
   "https://game8.co/articles/latest/silver-palace-launch-hits-11-million-downloads-and-rewards-players-free-pulls": {
     "file": "Silver_Palace_Launch_Hits_11_Million_Downloads_and.mp3",
     "hash": "977777da55dd0f4e8933446ed46f07e7f4c15d085f3e395ee52a956130a2987d"
@@ -954,6 +962,10 @@
   "https://game8.co/articles/latest/wolfenstein-3-confirmed-will-be-the-series-first-mainline-game-since-2017": {
     "file": "Wolfenstein_3_Confirmed,_Will_Be_the_Series\u2019_First.mp3",
     "hash": "1f5f6d8b7c58ef2d9c6a77440a15b61fd33f21fd68099cb30339f93a057c4da6"
+  },
+  "https://game8.co/articles/latest/world-of-warcraft-tv-series-and-halo-feature-film-in-the-works": {
+    "file": "World_of_Warcraft_TV_Series_and_Halo_Feature_Film_.mp3",
+    "hash": "5cfd2b2ed41ac660c537fda778e582024fd829c984a97ef5eda15387b755e03e"
   },
   "https://game8.co/articles/latest/wow-forever-casts-solo-levelings-aleks-le-as-every-male-skyborne-npc": {
     "file": "WoW_Forever_Casts_Solo_Leveling\u2019s_Aleks_Le_as_Ever.mp3",
@@ -3459,6 +3471,30 @@
     "file": "item_029.mp3",
     "hash": "c876ca292be781aaba0055e9e195ccdb1e171953474a314f34652d09ea3ac9a0"
   },
+  "https://i.pximg.net/img-original/img/2026/12/19/13/18/10/153418022_p0.png": {
+    "file": "item_017.mp3",
+    "hash": "264ec0e32bac90da797c6a32ad8b113c0043194154d84970897b724983bff4ee"
+  },
+  "https://i.pximg.net/img-original/img/2026/12/19/13/40/08/153418622_p0.png": {
+    "file": "item_012.mp3",
+    "hash": "b08bbff28970a78bc17565a5804289f74d9009950518b3c28942b7091ad7ee0b"
+  },
+  "https://i.pximg.net/img-original/img/2026/12/19/15/38/13/153421693_p0.png": {
+    "file": "item_013.mp3",
+    "hash": "587bbcd2d5f0e4b7baedf2e146b97388ace53b7d8374ab605eb3f440a550ef0f"
+  },
+  "https://i.pximg.net/img-original/img/2026/12/19/15/38/13/153421693_p1.png": {
+    "file": "item_014.mp3",
+    "hash": "1ded99b73dd8a26611198a62cd8af2f0b3a4369a89f969903536738ebe976be9"
+  },
+  "https://i.pximg.net/img-original/img/2026/12/19/19/42/23/153430385_p0.jpg": {
+    "file": "item_008.mp3",
+    "hash": "4569b9d1cf5c839083e5e5429f0254486519d9e10c6e5601b12836558170c8a9"
+  },
+  "https://i.pximg.net/img-original/img/2026/12/19/21/00/42/153434204_p0.jpg": {
+    "file": "item_007.mp3",
+    "hash": "ba7770425667f223341b06a7b2e4eabadbf9e4e32a4655747e5d47b8e468cc28"
+  },
   "https://icejiangyusky.lofter.com/post/1d7497b1_3f94b937b": {
     "file": "item_006.mp3",
     "hash": "e7d94d1351a91d7b8e79a5f151f9cc38d57e3480b0c593260347f14714506879"
@@ -3850,6 +3886,10 @@
   "https://re-run25.fanbox.cc/posts/13110636": {
     "file": "item_033.mp3",
     "hash": "23f677c3ed449ea64fb63a63aba701606288f19ec8f0bf66fed4bb1b7a5be774"
+  },
+  "https://re-run25.fanbox.cc/posts/13125822": {
+    "file": "item_004.mp3",
+    "hash": "af2f5ae88fa5eacc6d9d8d12639ad942cf502d07133af9f054e906a75934aaa1"
   },
   "https://ritter999.lofter.com/post/3f36f6_1ccc605a0": {
     "file": "item_009.mp3",
@@ -5311,6 +5351,10 @@
     "file": "CJ_Cowan,_a_Bungie_veteran,_and_key_figure_in_Halo.mp3",
     "hash": "c2f576a3f602349022f070da4670a8b6ca578f27753d1603b1e7b5e458073be9"
   },
+  "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox": {
+    "file": "Halo_is_getting_its_first_feature_film_and_Warcraf.mp3",
+    "hash": "4506ff65c5c0b5553f8a979dd5f9456a592e7ea3b3ca42bc5d23507887fef5f6"
+  },
   "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games": {
     "file": "Following_Microsoft's_decision_to_hand_the_Halo_se.mp3",
     "hash": "00422d8c63953935f53b933fd8755867ceb221c32aeae4eba69f051bdf5d7023"
@@ -5422,6 +5466,10 @@
   "https://www.eurogamer.net/legend-of-zelda-smaller-before-breath-of-the-wild": {
     "file": "The_Legend_of_Zelda_was_in_dire_straits_before_Bre.mp3",
     "hash": "f9f945bf7d54c36811e35b4004acf40abe80ec406922caaef707e592606d7022"
+  },
+  "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans": {
+    "file": "RGG_Studio_head_Masayoshi_Yokoyama_has_said_he_won.mp3",
+    "hash": "e8b48c5d7f45266378d8b0ab24d2779771a374874ebee4265d308aeb1eec5ab0"
   },
   "https://www.eurogamer.net/lord-of-the-rings-legolas-game-announced-crystal-dynamics": {
     "file": "Lord_of_the_Rings_Legolas_has_been_announced,_and_.mp3",
@@ -5690,6 +5738,10 @@
   "https://www.eurogamer.net/onimusha-way-of-the-sword-enemy-difficulty-capcom": {
     "file": "Even_before_Onimusha_Way_of_the_Sword_came_out,_th.mp3",
     "hash": "c8487b1958df5bfd0a5d04a5d21ba8cab0cb4531d9ca27f349d9d104a5422ccd"
+  },
+  "https://www.eurogamer.net/outlast-movie-neon-jt-petty": {
+    "file": "An_Outlast_movie_is_in_the_works_with_JT_Petty,_wh.mp3",
+    "hash": "2b51467d75478dfa26edac742b1a2a30088ff10c9e665a3eea1e596444a4b2ac"
   },
   "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration": {
     "file": "Overwatch_is_continuing_its_hot_streak_of_unexpect.mp3",
@@ -6334,6 +6386,10 @@
   "https://www.eurogamer.net/what-weve-been-playing-big-update-after-launch": {
     "file": "Welcome_back_to_our_regular_feature_where_we_say_a.mp3",
     "hash": "1f57a766a1456386fbd467a4ccf2178944eaab39bf44e397d2081c46d8ad6873"
+  },
+  "https://www.eurogamer.net/what-weve-been-playing-i-liked-the-talking-frogs": {
+    "file": "Hello_and_welcome_back_to_our_regular_feature_wher.mp3",
+    "hash": "ee229fc46a4ad0ae23228449eabbe5d537f27c07f428cb8d12ffa700733bb78c"
   },
   "https://www.eurogamer.net/what-weve-been-playing-its-slow-its-awkward-its-weird-and-its-hard": {
     "file": "Did_anything_notable_happen_this_week_Not_that_I_c.mp3",
@@ -7573,7 +7629,7 @@
   },
   "https://www.ign.com/articles/epic-games-pulls-palworld-from-its-store-and-cancels-fortnite-collab-because-we-messed-something-up": {
     "file": "Epic_Games_has_pulled_Palworld_from_its_store_and_.mp3",
-    "hash": "d9b14d50336abba1c1c8f479d6dbe34835a78b1934ae6e581b2535166065a220"
+    "hash": "977e8a3d7ee698f938243c09c32890753b4fce866f697b02b0d17c8894a799d6"
   },
   "https://www.ign.com/articles/epic-reveals-drop-rate-for-fortnites-pirate-token-following-pressure-from-fans": {
     "file": "Epic_Games_has_revealed_the_drop_rate_for_Fortnite.mp3",
@@ -8307,6 +8363,10 @@
     "file": "The_next_Halo_game_is_being_overseen_by_Xbox_and_A.mp3",
     "hash": "80266bbc3f93204aaf01f94bc2a9380e00981aef6cae4ca7104f77ab9ac8091e"
   },
+  "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance": {
+    "file": "Xbox_and_Skydance_are_working_together_to_make_a_H.mp3",
+    "hash": "e286f1ac9ac4c6ef8dbf0faeed459fdab125bcb83a8c21af88a479442e574759"
+  },
   "https://www.ign.com/articles/halo-new-developer-announced-by-activision-methodical-games": {
     "file": "Activision_has_named_the_development_team_that_wil.mp3",
     "hash": "428e71b942706db236f0bf618ab5fee95e95f5d6fa67558e6b871507de07a5c5"
@@ -8541,7 +8601,7 @@
   },
   "https://www.ign.com/articles/io-interactive-ceo-says-zero-ai-was-used-in-007-first-light": {
     "file": "Hakan_Abrak,_CEO_of_IO_Interactive,_told_us_that_0.mp3",
-    "hash": "59f416f952f53bddc53161d0b5bb63ade72d822860b2521416d2bc337bd9ade9"
+    "hash": "f48af57ef0fb0b118995576fb018a39ddaf68882cddfc122e9143801637f87b2"
   },
   "https://www.ign.com/articles/is-the-dc-cinematic-universe-just-cursed": {
     "file": "Is_the_DC_Cinematic_Universe_just_cursed_Because_i.mp3",
@@ -9209,7 +9269,7 @@
   },
   "https://www.ign.com/articles/nintendo-announces-legend-of-zelda-movie-direct-with-a-first-look-at-the-live-action-hyrule": {
     "file": "Nintendo_has_announced_a_Legend_of_Zelda_Direct,_w.mp3",
-    "hash": "fda69e4e7fdc45913ea981089b019143e56ce3a4b9f7f2ede9b67bc97cad7068"
+    "hash": "ecd46049d0f44c0e2fd1ac04cbc4fed0f73cd7f09190070d427c9f55fc880f37"
   },
   "https://www.ign.com/articles/nintendo-defends-decision-to-cut-mario-and-yoshi-easter-eggs-from-the-legend-of-zelda-ocarina-of-time-remake": {
     "file": "Nintendo_has_defended_its_decision_to_scrub_the_se.mp3",
@@ -10533,7 +10593,7 @@
   },
   "https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam": {
     "file": "Right_after_Vampire_Survivors_developer_Poncle_jus.mp3",
-    "hash": "ba726fb432629bd235ef1815453e3f4d4e9c1d4ab552802a95f40942c7feadf5"
+    "hash": "dbf1c536ae4d4a7d166f2b878e771d8abd93cda82e3ea6dea75e7700d7cebe59"
   },
   "https://www.ign.com/articles/vampire-survivors-final-update-is-upcoming-terraria-collaboration-expansion-pack-due-early-2027": {
     "file": "In_the_five_years_since_Vampire_Survivors_came_out.mp3",
@@ -10986,6 +11046,10 @@
   "https://www.rednote.com/discovery/item/68c63488000000001d017889?xsec_token=ABf8jnkwVVfQSVLrnjJac2cU_bhI69lE91J6UCnnOY_dE=": {
     "file": "item_017.mp3",
     "hash": "095eb73cb098cdf652cdddc2eeaf967ee4e65cbe5eed20f637d9faa93624a3d0"
+  },
+  "https://www.rednote.com/discovery/item/68cfd24c000000001202cbca?xsec_token=CBH6eRCMfBRBV6cEzZnO04t7BjqDA1KeOiASgkmYt7eoA=": {
+    "file": "item_009.mp3",
+    "hash": "9ac690be91ce1d1e4ec24978c71e1483af212ce783e19e939f2b227690c0fffa"
   },
   "https://www.rednote.com/discovery/item/68fef7760000000005012ce1?xsec_token=CBcS6lmHnO2-q0J7qiHkDa22WZ1HVEnR5wbgLK_DGUNKQ=": {
     "file": "item_015.mp3",
@@ -11855,6 +11919,10 @@
     "file": "item_014.mp3",
     "hash": "92688223a65909dac4d612f43690c5aa619a9bfcc49852057b230b31c098c228"
   },
+  "https://x.com/AngyKiui/status/2133935776014762388": {
+    "file": "item_001.mp3",
+    "hash": "ab7f95da3d5d936e46ba5d404d126f73a55f62ee389882ee5765c5a36bb35ecd"
+  },
   "https://x.com/Anty_The_/status/2124415504182055232": {
     "file": "item_019.mp3",
     "hash": "7fd9a66f597dfffcda46ebb7bb9d74b36454d2080a6d74804cb90ec3b9dc6da9"
@@ -12006,6 +12074,10 @@
   "https://x.com/Beru_popooo/status/2131690532535492670": {
     "file": "item_001.mp3",
     "hash": "ce586018a63814a51b4253ad2bcf364bd2dcb095aebe62de286be6582619a2a9"
+  },
+  "https://x.com/BlackTEAktme/status/2134151331124506944": {
+    "file": "item_011.mp3",
+    "hash": "2161e379e59b47620a6cefc05ea72a60242e4e13d2b23d6668d3c414508e5851"
   },
   "https://x.com/BlackTea_AJIA/status/2123083999564509319": {
     "file": "item_009.mp3",
@@ -12174,6 +12246,10 @@
   "https://x.com/DokkS_mat/status/2132752900103544911": {
     "file": "item_017.mp3",
     "hash": "bc7268153d0635be73b5fac570b47ddcba674a9ddc7402acc19529624190fb8d"
+  },
+  "https://x.com/Drasdr7513/status/2134251599614894332": {
+    "file": "item_002.mp3",
+    "hash": "b4fe6abaed6f916e6585aba3113b304d2633cb458ffdb0a72364490024b9523e"
   },
   "https://x.com/Dregs477526/status/2117581882632413481": {
     "file": "item_001.mp3",
@@ -12850,6 +12926,10 @@
   "https://x.com/LilacHinami/status/2128139112096158036": {
     "file": "item_015.mp3",
     "hash": "9d55122049f4343dea4b189a0a44038d4c32b6a26ffd539777a2ee4884195c1e"
+  },
+  "https://x.com/LilacHinami/status/2134257153989132673": {
+    "file": "item_003.mp3",
+    "hash": "fff3c0bf4df1b35c96449007b6e005c0f10a2ebaac57cb4799edc7b1c1105a88"
   },
   "https://x.com/Lilly_dpt/status/2119396953587163370": {
     "file": "item_007.mp3",
@@ -15539,6 +15619,10 @@
     "file": "item_028.mp3",
     "hash": "b3605c950cc4c7057a5047a38c22a071f2e86eefbdf379b545649b9a3fe28bc5"
   },
+  "https://x.com/hateruho/status/2134214171571155328": {
+    "file": "item_010.mp3",
+    "hash": "c928283577c3eda6b7ca8b4aeb42a8ed9ffd8894f7f403127e4a169bcb191532"
+  },
   "https://x.com/hatiyo_/status/2119146018960974318": {
     "file": "item_018.mp3",
     "hash": "09ab56f867ffa58b5321240440ecf3fcbd2a5736201a586327c2654e959ed455"
@@ -16635,9 +16719,21 @@
     "file": "item_002.mp3",
     "hash": "541e274a0c925205f195b797475994c359f7c04f5dd1fb06f12bf3917c15dd3b"
   },
+  "https://x.com/maybecarrot/status/2134232562491150711": {
+    "file": "item_006.mp3",
+    "hash": "dba679a7a880114dd2508fbc5945b7707adbd3a97af8725883a5c0b8428d0d3a"
+  },
   "https://x.com/maymaymay7523/status/2133215573328933006": {
     "file": "item_009.mp3",
     "hash": "7d93d93dd0a68716d87ea245b2374d382df33d837d54fa5c5c93038acbddcea1"
+  },
+  "https://x.com/maymaymay7523/status/2134121566854070365": {
+    "file": "item_000.mp3",
+    "hash": "49de8028b51f0e5c4e71e9128575da57974e299139a0e9cf376b2b9a5ccf62c9"
+  },
+  "https://x.com/maysrain5/status/2134265561597288620": {
+    "file": "item_005.mp3",
+    "hash": "4be5810901fcf9b6f19e312a771355471469c160ddd230709d76cbb88a97b978"
   },
   "https://x.com/mazime_1218/status/2117616120878477475": {
     "file": "item_004.mp3",
@@ -17390,6 +17486,10 @@
   "https://x.com/nyo_ny9/status/2130878299010396508": {
     "file": "item_042.mp3",
     "hash": "f825c483f8bcb12e9c6c003be245cb18e3dc3cc8bb327d6c75ff1de844df9dd4"
+  },
+  "https://x.com/nyo_ny9/status/2134157207344460104": {
+    "file": "item_015.mp3",
+    "hash": "a07c19f8997f1b66d6860bf13fddceb2b713a710ea9598b2db54f44d09c917a9"
   },
   "https://x.com/o_meeeet/status/2120735535790805153": {
     "file": "item_011.mp3",
@@ -18259,6 +18359,10 @@
     "file": "item_016.mp3",
     "hash": "c9c16ddab5567521c48fca534f7f008da9563d2f954b822fa82e8bab1efb6147"
   },
+  "https://x.com/seijousai/status/2133217029473837495": {
+    "file": "item_019.mp3",
+    "hash": "f94385633a241357ffb07926132006b8d16ea092075aae508cbab48dea0ab2ea"
+  },
   "https://x.com/seirorath/status/2125877560387272811": {
     "file": "item_024.mp3",
     "hash": "cc786f46baeb46db5b2bc1b5b0ff6d4af611cc7eff6f0d5a468157e069009395"
@@ -18415,6 +18519,10 @@
     "file": "item_030.mp3",
     "hash": "d083fa0ee130ac2670037c31160ce4f686d3356d29aebcb878a91746c8394eb1"
   },
+  "https://x.com/sinainaruayane/status/2133457142892077370": {
+    "file": "item_018.mp3",
+    "hash": "9478e5f17f5e2d6d89625b809df18ec12485fe1ccad97865821a02a54ba9493c"
+  },
   "https://x.com/siwwj80713/status/2064191228665807265": {
     "file": "item_013.mp3",
     "hash": "dc938ef65c3ffb18ba2f2562202076fb1d94d0fef79ad77ac593279ff94b1e38"
@@ -18454,6 +18562,10 @@
   "https://x.com/softietheartist/status/1388683610472034306": {
     "file": "item_009.mp3",
     "hash": "5bbe38af094223783d6fba4d35f6d7ab31aff4c6844ace2b78a6a93a8f8fd057"
+  },
+  "https://x.com/sollamola/status/1339762063694942208": {
+    "file": "item_020.mp3",
+    "hash": "798c7da4484a407c933ded60efcfb5561e819ba22cc2229024c8b08a5572c850"
   },
   "https://x.com/solnette_07/status/2129490886665121981": {
     "file": "item_038.mp3",
@@ -19062,6 +19174,10 @@
   "https://x.com/whyyranuu/status/2121616066673831970": {
     "file": "item_016.mp3",
     "hash": "3347bc09a013926d8cb0b1a1f23a25740d5a48546de35c7dcff97162dc957cab"
+  },
+  "https://x.com/wickedschaos/status/2134063498405834928": {
+    "file": "item_021.mp3",
+    "hash": "977fa28bd883af9a346e89fb2ba59499ec7d47f6c430ce672787ed3f36ca0f2c"
   },
   "https://x.com/wickesdt/status/2093758475545280719": {
     "file": "item_017.mp3",
