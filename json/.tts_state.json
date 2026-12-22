@@ -1443,6 +1443,10 @@
     "file": "item_004.mp3",
     "hash": "74734939f9e15b596b108cfe0f7191c3142c4d84139398ec4949230c37853df1"
   },
+  "https://i.pximg.net/img-original/img/2023/03/24/15/26/32/106508775_p0.png": {
+    "file": "item_003.mp3",
+    "hash": "57bb2f0f0f814550680e839b7917a8ff68e9e85f1f99487575f9db5acb6e6c11"
+  },
   "https://i.pximg.net/img-original/img/2023/04/01/18/26/42/106763740_p33.jpg": {
     "file": "item_001.mp3",
     "hash": "bb1dc77873667483946d06c56985eac8bb45af9800a3347e6d4445b2cce503f6"
@@ -1891,6 +1895,10 @@
     "file": "item_027.mp3",
     "hash": "1441ed9d956a80348bfef1e02aa19744ea0f5b17ec5471962f960f667cfdcb40"
   },
+  "https://i.pximg.net/img-original/img/2026/03/19/21/45/16/142493798_p0.png": {
+    "file": "item_004.mp3",
+    "hash": "f6b5ce401ff2c1fea7366810054066dd9d33fd2c3b7f92296786fb4b78ae7793"
+  },
   "https://i.pximg.net/img-original/img/2026/03/28/00/23/23/142821248_p0.jpg": {
     "file": "item_031.mp3",
     "hash": "f907928f15b788ad17088c1beed506142efa1ec8c180b879f9914a1550a614ed"
@@ -2102,6 +2110,10 @@
   "https://i.pximg.net/img-original/img/2026/09/22/15/53/23/149969865_p4.png": {
     "file": "item_009.mp3",
     "hash": "840c263b054985913ab8031850027cb5e9ced1304c28eef19c229f84751774da"
+  },
+  "https://i.pximg.net/img-original/img/2026/09/22/16/44/06/149952833_p0.png": {
+    "file": "item_002.mp3",
+    "hash": "51584fb9c9f1f7fa5e140317647f6f8a78a48b9b8da1c98bf69d3f0ce6847617"
   },
   "https://i.pximg.net/img-original/img/2026/09/23/15/44/41/150011230_p37.jpg": {
     "file": "item_033.mp3",
@@ -4151,6 +4163,10 @@
     "file": "item_011.mp3",
     "hash": "17719ccb790bdd678dc20de56bbd2f13a5ce42929384af88eb2509dc0e318756"
   },
+  "https://re-run25.fanbox.cc/posts/13142057": {
+    "file": "item_000.mp3",
+    "hash": "3e59d642221e75611bf99bc6e17f21a448d1575e4703b007ba96fee8fd01ad6a"
+  },
   "https://ritter999.lofter.com/post/3f36f6_1ccc605a0": {
     "file": "item_009.mp3",
     "hash": "b51232b344d3366b9bfc9f20193248dd181890719d74e6557183ba55d23af034"
@@ -5059,6 +5075,10 @@
     "file": "Fortnite_creator_Epic_Game's_infatuation_with_gene.mp3",
     "hash": "fcbb51eaf97fb97cacd28f2662e7c3f792fbb56e8cc5b4c7c1e6ba4876f1a1e3"
   },
+  "https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training": {
+    "file": "Epic_Games_might_be_all_in_on_supporting_generativ.mp3",
+    "hash": "1525119fa03df3d968ad37ae7bdae1aa7c98fa7fd448d0629964e969fb63215d"
+  },
   "https://www.eurogamer.net/epic-genai-fortnite-unreal-engine-6-no-longer-writing-code": {
     "file": "To_no_one's_surprise,_Epic_Games_has_now_confirmed.mp3",
     "hash": "f8da510b08f80c6fab6d78d989818146bf36a7c1e3c662291ca0c1275013d43b"
@@ -5250,6 +5270,10 @@
   "https://www.eurogamer.net/grand-theft-auto-6-gen-ai-chatbots-work-faster-prompts": {
     "file": "Things_continue_to_get_messy_in_the_community_of_p.mp3",
     "hash": "6436926c80a88b38b0d084241c4a01f4ddc980fef06bdda336a356074e22bd83"
+  },
+  "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies": {
+    "file": "Grand_Theft_Auto_6_has_been_out_for_a_little_over_.mp3",
+    "hash": "ecf0ce84893899f32d71d332ab50df9bd2aa1f433a5431cd38b320c0c9a541d7"
   },
   "https://www.eurogamer.net/grand-theft-auto-6-meet-the-developers-tackling-it-head-on": {
     "file": "Grand_Theft_Auto_6._It's_got_cool_cars,_crime,_a_b.mp3",
@@ -5782,6 +5806,10 @@
   "https://www.eurogamer.net/magic-the-gathering-planeswalker-netflix-animated-series-2027": {
     "file": "Netflix's_long_gestating_Magic_The_Gathering_anima.mp3",
     "hash": "5d8878861aac3f93b41d630f34da9edf1907a25a3d7d191904dba05d836efda8"
+  },
+  "https://www.eurogamer.net/marathon-best-of-2026": {
+    "file": "As_2026_draws_to_a_close,_Eurogamer_is_celebrating.mp3",
+    "hash": "f8dfc77c951ee1a8f9046b657bda5c1dcd7450d0bf295a9df6a351d04ac0da3f"
   },
   "https://www.eurogamer.net/marathon-cryo-archive-pve-expedition": {
     "file": "Marathon's_new_PvE_game_mode_Expeditions_seems_to_.mp3",
@@ -7197,7 +7225,7 @@
   },
   "https://www.ign.com/articles/avengers-doomsday-has-awakened-gambit-x-shang-chi-shippers-and-channing-tatum-and-simu-liu-are-leaning-into-it": {
     "file": "Avengers_Doomsday_has_spawned_a_new_wave_of_Gambit.mp3",
-    "hash": "7d6d349e08ba1095fe711dc586e98d0b02f79cfbc190d5d092a79626bc9f27c5"
+    "hash": "7c093908e07d5d7f8a0ab1bf338cc752bf001be3f6209eaacfc0f020851caf1d"
   },
   "https://www.ign.com/articles/avengers-doomsday-is-being-picked-apart-for-plot-holes-by-marvel-fans": {
     "file": "Avengers_Doomsday_has_been_a_pretty_divisive_movie.mp3",
@@ -7205,7 +7233,7 @@
   },
   "https://www.ign.com/articles/avengers-doomsday-is-getting-all-kinds-of-fan-made-deleted-scenes-thanks-to-ai-slop-videos": {
     "file": "It_seems_clear_that_Avengers_Doomsday_left_a_lot_o.mp3",
-    "hash": "5922ac3428a98509a0d9ea01297af9e1fb7577a3185194ed9ca440be928e7158"
+    "hash": "1a40ab3891aa36a2708ac164b9f50c1c970174d5e37bf4d55312aca3c298369d"
   },
   "https://www.ign.com/articles/avengers-doomsday-marketing-confirms-spoilery-fates-of-various-marvel-heroes-and-gives-hope-for-the-return-of-a-dead-character": {
     "file": "Avengers_Doomsday_completely_changed_the_MCU_forev.mp3",
@@ -7225,7 +7253,7 @@
   },
   "https://www.ign.com/articles/avengers-doomsday-post-credits-scene-now-reportedly-included-in-all-showings-not-just-infinity-vision": {
     "file": "Following_Disney\u2019s_confirmation_to_IGN_that_the_Av.mp3",
-    "hash": "2d9121b1cf4d2ca277e0af76c147347f4b1ce2fefa2633777d0c692d907df5a3"
+    "hash": "f89ef6609a375d8e2dfd350a3f22b68f3c70648ca163a818f3ed23bd0e7a465b"
   },
   "https://www.ign.com/articles/avengers-doomsday-poster-gives-us-our-closest-look-at-doctor-dooms-mask-yet": {
     "file": "Marvel_Studios_has_released_a_new_Avengers_Doomsda.mp3",
@@ -7881,7 +7909,7 @@
   },
   "https://www.ign.com/articles/disney-doesnt-want-the-public-to-know-exactly-how-much-avengers-doomsday-cost-to-make": {
     "file": "Avengers_Doomsday_might_be_one_of_the_highest_gros.mp3",
-    "hash": "b420483bcb553c427d46e1182163c391a2832cff470512765ac98326f3e0aace"
+    "hash": "4730400295c1003a1051e6f6cb405816e1d4f367804c49f5baa965ddb20cd29b"
   },
   "https://www.ign.com/articles/disney-dreamlight-valleys-lilo-stitch-update-home-alone": {
     "file": "The_house_from_Home_Alone_will_be_available_in_the.mp3",
@@ -8953,7 +8981,7 @@
   },
   "https://www.ign.com/articles/i-dont-want-to-be-harry-again-daniel-radcliffe-has-no-desire-to-return-in-the-cursed-child-broadway-play": {
     "file": "Daniel_Radcliffe_is_officially_done_playing_The_Bo.mp3",
-    "hash": "00e8bc7f29670d356a5228ab37f3e9498b28a3b9aa9ab331130fc2d4114729f5"
+    "hash": "0388e3f70cd58a66be5a5cee7781554e25b0aef830c4e430a4eb938622215705"
   },
   "https://www.ign.com/articles/i-feel-like-modding-is-kind-of-dying-mass-effect-3-multiplayer-modder-on-ais-impact-on-the-scene": {
     "file": "Over_the_past_few_months,_there's_been_a_sort_of_e.mp3",
@@ -9201,7 +9229,7 @@
   },
   "https://www.ign.com/articles/judge-rules-that-playstation-customers-arent-owed-tariff-refunds": {
     "file": "Earlier_this_year,_a_group_of_PS5_buyers,_led_by_A.mp3",
-    "hash": "e3e45f1970c8d0315377421a65c7a33770292007f1dc92fd98e63b1fd19427b7"
+    "hash": "2de6cf533ab0f5b7e309c4636aec1985d43f8f1e576a40575531c0080fd9c17e"
   },
   "https://www.ign.com/articles/judi-dench-daniel-craig-skyfall-m-death": {
     "file": "Dame_Judi_Dench,_who_portrayed_007\u2019s_boss_M_in_eig.mp3",
@@ -9777,7 +9805,7 @@
   },
   "https://www.ign.com/articles/no-the-wow-token-isnt-coming-to-world-of-warcraft-forever-not-yet-at-least": {
     "file": "When_Blizzard_first_announced_WoW_Forever_at_Blizz.mp3",
-    "hash": "1ade9e91e247c11418496eea5302d2579b9082a058a43d386ce0fc4daa9a7d5e"
+    "hash": "5d6fde3e243f592975068a73a116637fbeb67f133497e0043ee834faee120a2e"
   },
   "https://www.ign.com/articles/noah-jupes-mystery-role-in-avengers-secret-wars-might-have-just-been-confirmed": {
     "file": "Noah_Jupe\u2019s_mystery_role_in_Avengers_Secret_Wars_m.mp3",
@@ -9926,6 +9954,10 @@
   "https://www.ign.com/articles/percy-jackson-viewership-boost-nolan-odyssey": {
     "file": "Percy_Jackson_and_the_Olympians_showrunners_explai.mp3",
     "hash": "3819222ebbb46a7ac06b4b760244ca07379b444cc8fcd3e1941e12191f2b6f5c"
+  },
+  "https://www.ign.com/articles/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes-says-he-wanted-to-teach-him-a-lesson-for-being-anti-ai": {
+    "file": "An_indie_developer_has_said_they're_quitting_the_i.mp3",
+    "hash": "905822524f63c16a843678b6a0e00d46dd511cc7ffcee6b488413ef41e542226"
   },
   "https://www.ign.com/articles/persona-1-remake-footage-seemingly-leaks-online": {
     "file": "What_appears_to_be_gameplay_footage_from_an_unanno.mp3",
@@ -10778,6 +10810,10 @@
   "https://www.ign.com/articles/the-game-awards-live-music-gta-6": {
     "file": "A_live_performance_of_GTA_6\u2019s_soundtrack_is_headin.mp3",
     "hash": "cc35f4e14a9e15d9388681661e28423f26e8b48e74a05a4c91a214344022890e"
+  },
+  "https://www.ign.com/articles/the-gta-6-mapping-project-is-over-but-for-the-people-behind-it-the-work-has-only-just-begun": {
+    "file": "Now_GTA_6_is_out,_what_will_the_army_of_people_who.mp3",
+    "hash": "a989d4bb58ca674f6021058a06f0ee414f5d5f5474ee79bb249bbcef115ae073"
   },
   "https://www.ign.com/articles/the-gta-leaker-who-revealed-lucia-after-hacking-rockstar-through-his-hotel-tv-pleads-guilty": {
     "file": "Arion_Kurtaj,_21,_pleads_guilty_to_cybercrimes_rel.mp3",
@@ -15163,6 +15199,10 @@
     "file": "item_037.mp3",
     "hash": "8509d02c9613dea5a0e99e0131c5ca19b742f790c547f1a8856273e3cd0e25a3"
   },
+  "https://x.com/assaultlily_lb/status/2135211281514910029": {
+    "file": "item_001.mp3",
+    "hash": "910c915a6aeee07b9a75c18fdc1972e5a0f200161d5140b2ace131ecd76e90ec"
+  },
   "https://x.com/asukart00works/status/2117771255407693925": {
     "file": "item_015.mp3",
     "hash": "1674cb4dfdfc59713bbd766519aec8da24ef8c01e7a4a08daed57519fe1afb27"
@@ -15788,7 +15828,7 @@
     "hash": "62ea893199101e2e33b1f6ae29f392ff49bbadb8f2b7ed4b49ebf46b72365492"
   },
   "https://x.com/eardoor_1022/status/2134562555167453233": {
-    "file": "item_012.mp3",
+    "file": "item_017.mp3",
     "hash": "fc608ca2c1b2674c60ab529ac70677b831d9c84826c4cb4e868dbf44b985ca4a"
   },
   "https://x.com/eddybird55555/status/2114410434094870662": {
