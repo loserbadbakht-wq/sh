@@ -1251,6 +1251,10 @@
     "file": "item_011.mp3",
     "hash": "02c7dc7c354a22dfbde8229828bc9b07fe82548a3baf3f50d3bd41972b856047"
   },
+  "https://i.pximg.net/img-original/img/2020/09/09/16/47/25/84258692_p0.jpg": {
+    "file": "item_004.mp3",
+    "hash": "a1ee8d1e420a0102b920d3a7706b0320330762981f090120ddd81392362ca24c"
+  },
   "https://i.pximg.net/img-original/img/2020/09/09/22/41/34/84265959_p10.png": {
     "file": "item_013.mp3",
     "hash": "ae60e806da8e41668382df3121d62d208a97a0be9211263f0f16d1025f241631"
@@ -1378,6 +1382,10 @@
   "https://i.pximg.net/img-original/img/2022/07/01/01/37/28/99415834_p13.jpg": {
     "file": "item_036.mp3",
     "hash": "b36c28c55980ed65f9cdfb38cdafd52109814da2be3f4c1cff1f6f2011d3472b"
+  },
+  "https://i.pximg.net/img-original/img/2022/07/28/21/36/39/100060205_p0.jpg": {
+    "file": "item_005.mp3",
+    "hash": "8f54b0f2875a94a2e81d47594f81ff2e93c561fe18c127bdd26b02d933dccfc4"
   },
   "https://i.pximg.net/img-original/img/2022/08/01/17/01/09/100155752_p0.jpg": {
     "file": "item_009.mp3",
@@ -3734,6 +3742,10 @@
   "https://i.pximg.net/img-original/img/2026/12/21/20/48/27/153520252_p0.jpg": {
     "file": "item_011.mp3",
     "hash": "3884d56ceabe3133d669a7e1fcef8f4023c5d16718d94d0e6fc0cd7715aec20e"
+  },
+  "https://i.pximg.net/img-original/img/2026/12/22/08/00/27/153539915_p0.png": {
+    "file": "item_014.mp3",
+    "hash": "bac7dc5b384ab8052cf1857d72776355c45496a1b479fe6da7719becf595ba81"
   },
   "https://icejiangyusky.lofter.com/post/1d7497b1_3f94b937b": {
     "file": "item_006.mp3",
@@ -7185,7 +7197,23 @@
   },
   "https://www.ign.com/articles/avengers-doomsday-has-awakened-gambit-x-shang-chi-shippers-and-channing-tatum-and-simu-liu-are-leaning-into-it": {
     "file": "Avengers_Doomsday_has_spawned_a_new_wave_of_Gambit.mp3",
-    "hash": "7c093908e07d5d7f8a0ab1bf338cc752bf001be3f6209eaacfc0f020851caf1d"
+    "hash": "7d6d349e08ba1095fe711dc586e98d0b02f79cfbc190d5d092a79626bc9f27c5"
+  },
+  "https://www.ign.com/articles/avengers-doomsday-is-being-picked-apart-for-plot-holes-by-marvel-fans": {
+    "file": "Avengers_Doomsday_has_been_a_pretty_divisive_movie.mp3",
+    "hash": "3efe492e34dea018cfc003cf9b5a8449d372e7d54fefeb12409042a7cc518d8e"
+  },
+  "https://www.ign.com/articles/avengers-doomsday-is-getting-all-kinds-of-fan-made-deleted-scenes-thanks-to-ai-slop-videos": {
+    "file": "It_seems_clear_that_Avengers_Doomsday_left_a_lot_o.mp3",
+    "hash": "5922ac3428a98509a0d9ea01297af9e1fb7577a3185194ed9ca440be928e7158"
+  },
+  "https://www.ign.com/articles/avengers-doomsday-marketing-confirms-spoilery-fates-of-various-marvel-heroes-and-gives-hope-for-the-return-of-a-dead-character": {
+    "file": "Avengers_Doomsday_completely_changed_the_MCU_forev.mp3",
+    "hash": "c87a66135f9f587fdc37cb5067efc25674ba44b140dc34df370e15531ae53358"
+  },
+  "https://www.ign.com/articles/avengers-doomsday-plot-is-a-little-too-similar-to-super-smash-bros-brawls-story-mode-fans-say": {
+    "file": "Avengers_Doomsday's_plot_and_Super_Smash_Bros._Bra.mp3",
+    "hash": "8b57b41f0d851b143ddb4b105bbcde2081322297dd09855efcdad151ba5b7f09"
   },
   "https://www.ign.com/articles/avengers-doomsday-post-credits-diy-theater-recreation": {
     "file": "A_local_theater_that_wasn\u2019t_certified_for_Infinity.mp3",
@@ -7194,6 +7222,10 @@
   "https://www.ign.com/articles/avengers-doomsday-post-credits-scene-limited-to-infinity-vision-screenings-only": {
     "file": "Disney_has_confirmed_to_IGN_that_Avengers_Doomsday.mp3",
     "hash": "ab05fd1e824bc389c49e632a220d157fe2a0848bc27c70a852e39aca59dd40ad"
+  },
+  "https://www.ign.com/articles/avengers-doomsday-post-credits-scene-now-reportedly-included-in-all-showings-not-just-infinity-vision": {
+    "file": "Following_Disney\u2019s_confirmation_to_IGN_that_the_Av.mp3",
+    "hash": "2d9121b1cf4d2ca277e0af76c147347f4b1ce2fefa2633777d0c692d907df5a3"
   },
   "https://www.ign.com/articles/avengers-doomsday-poster-gives-us-our-closest-look-at-doctor-dooms-mask-yet": {
     "file": "Marvel_Studios_has_released_a_new_Avengers_Doomsda.mp3",
@@ -7217,7 +7249,7 @@
   },
   "https://www.ign.com/articles/avengers-doomsday-social-media-trend-has-people-yelling-out-fake-spoilers-in-movie-theaters": {
     "file": "Avengers_Doomsday_is_the_biggest_movie_in_the_worl.mp3",
-    "hash": "12b84dc8ed4bb861052dc32a5bc455af0574b187d5849f2734aa55471fc7fd8b"
+    "hash": "269750e9d22f740ef5d4050e54521b6faf813b563b70425a34404ef3a00cac90"
   },
   "https://www.ign.com/articles/avengers-doomsday-star-hayley-atwell-teases-new-trailer-for-monday": {
     "file": "Avengers_Doomsday_star_and_Captain_Carter_actor_Ha.mp3",
@@ -7847,6 +7879,10 @@
     "file": "Over_the_last_decade,_Discord_has_become_the_de_fa.mp3",
     "hash": "16dc9fd421f4e8fb82fedb0659f8fae11a53fd00605ce60798651a726c7237f1"
   },
+  "https://www.ign.com/articles/disney-doesnt-want-the-public-to-know-exactly-how-much-avengers-doomsday-cost-to-make": {
+    "file": "Avengers_Doomsday_might_be_one_of_the_highest_gros.mp3",
+    "hash": "b420483bcb553c427d46e1182163c391a2832cff470512765ac98326f3e0aace"
+  },
   "https://www.ign.com/articles/disney-dreamlight-valleys-lilo-stitch-update-home-alone": {
     "file": "The_house_from_Home_Alone_will_be_available_in_the.mp3",
     "hash": "954af0d05862b8cdc7a079096ea7ff75c003d50377c6c19c935e7a2bc6c4bacb"
@@ -7925,7 +7961,7 @@
   },
   "https://www.ign.com/articles/dungeon-crawler-carl-is-getting-a-feature-film-directed-by-taika-waititi": {
     "file": "Dungeon_Crawler_Carl_is_getting_a_feature_film_dir.mp3",
-    "hash": "0883c4b9250598cfdd11d8b4715a58b53471f25e7f317faba66c4cca7399bc8b"
+    "hash": "a63510acd30dc74a51251d9ee836c17e627a399ace21ea0d193e8bb3360e3b58"
   },
   "https://www.ign.com/articles/ea-adds-dont-delete-message-to-madden-nfl-27-in-bid-to-keep-players-from-making-room-ahead-of-gta-6": {
     "file": "EA_has_added_a_don't_delete_pop_up_message_to_Madd.mp3",
@@ -8689,7 +8725,7 @@
   },
   "https://www.ign.com/articles/gta-6-where-to-find-those-gray-sweatpants-for-jason": {
     "file": "Here's_where_to_buy_Jason_Duvall's_gray_sweatpants.mp3",
-    "hash": "135f9bb567daa85e845c77e624d9cafcbd1d26165bd712ade45f07d654e82e0c"
+    "hash": "ba008b674e22d4fc8845914c0f89a0f401fd4b80a8883c7f5a6aacc31e9327f5"
   },
   "https://www.ign.com/articles/gta-6-will-do-something-the-franchise-has-never-done-before-encourage-empathy": {
     "file": "Rockstar_has_confirmed_GTA_6_features_something_th.mp3",
@@ -8914,6 +8950,10 @@
   "https://www.ign.com/articles/i-dont-pander-to-them-rgg-boss-masayoshi-yokoyama-sparks-backlash-over-comments-about-female-yakuza-fans": {
     "file": "Masayoshi_Yokoyama,_the_head_of_Ryu_Ga_Gotoku_stud.mp3",
     "hash": "35a521f0eb323a3270bbd27b83ae2de091423ea9a7fb97cca31fa51d6ddf4134"
+  },
+  "https://www.ign.com/articles/i-dont-want-to-be-harry-again-daniel-radcliffe-has-no-desire-to-return-in-the-cursed-child-broadway-play": {
+    "file": "Daniel_Radcliffe_is_officially_done_playing_The_Bo.mp3",
+    "hash": "00e8bc7f29670d356a5228ab37f3e9498b28a3b9aa9ab331130fc2d4114729f5"
   },
   "https://www.ign.com/articles/i-feel-like-modding-is-kind-of-dying-mass-effect-3-multiplayer-modder-on-ais-impact-on-the-scene": {
     "file": "Over_the_past_few_months,_there's_been_a_sort_of_e.mp3",
@@ -12399,6 +12439,10 @@
     "file": "item_019.mp3",
     "hash": "90697a3b4fedcfd28fec987df02260214660b03309bcc81d234183c43ea151bb"
   },
+  "https://x.com/Alika_Seiki/status/2135177898332205456": {
+    "file": "item_000.mp3",
+    "hash": "fddb3b40f242a216ae25df1dcd7e5a5039f5542dea5dc25604d9330b2b9329df"
+  },
   "https://x.com/Allison0084/status/2131763874156433547": {
     "file": "item_024.mp3",
     "hash": "8311172439a16d2e3abb32f1b86f4da5f09e22aeda97f3916e270c388aa4f866"
@@ -15743,6 +15787,10 @@
     "file": "item_012.mp3",
     "hash": "62ea893199101e2e33b1f6ae29f392ff49bbadb8f2b7ed4b49ebf46b72365492"
   },
+  "https://x.com/eardoor_1022/status/2134562555167453233": {
+    "file": "item_012.mp3",
+    "hash": "fc608ca2c1b2674c60ab529ac70677b831d9c84826c4cb4e868dbf44b985ca4a"
+  },
   "https://x.com/eddybird55555/status/2114410434094870662": {
     "file": "item_001.mp3",
     "hash": "e5cdf6c40fe97197e654c7bc0867def84bc3f74418a2f65d56685ffae05e391d"
@@ -15910,6 +15958,10 @@
   "https://x.com/fireemblazem/status/2133075054338441458": {
     "file": "item_032.mp3",
     "hash": "d746b6294f7c0134c28e704a4b28b6774a93c27140e8e1da05586f598c82e512"
+  },
+  "https://x.com/fishballw/status/2104599810120782267": {
+    "file": "item_002.mp3",
+    "hash": "1552cdcf88ca4b2935727626e4d95e95806207fa3e60c207383c4f0f9dde4d34"
   },
   "https://x.com/flaneurud/status/2129142204820238590": {
     "file": "item_032.mp3",
@@ -16226,6 +16278,10 @@
   "https://x.com/hamchan69/status/2115807914015568146": {
     "file": "item_007.mp3",
     "hash": "41907608a13ebaa65983e5012a1c342790f58528967c8cfd4ee7b7e0971c981d"
+  },
+  "https://x.com/hamilkomeda/status/2134557124563005941": {
+    "file": "item_009.mp3",
+    "hash": "24ea09b47f9a50c1267906fb1355b3af948f44c88421cd4a21473f43cfb18935"
   },
   "https://x.com/han0579/status/2120603419954262141": {
     "file": "item_015.mp3",
@@ -16683,6 +16739,10 @@
     "file": "item_019.mp3",
     "hash": "7a1c0a704dd514b309bf84d0abc4b6d1ab08f27f970c7b23002df81d6377c1f4"
   },
+  "https://x.com/irodori_sesami/status/2134588547940352164": {
+    "file": "item_007.mp3",
+    "hash": "c575b2a9bdec5557387a4ba8859ec24d1e525e82ee50b5d80720217030f90085"
+  },
   "https://x.com/isome_info/status/2131364756569424137": {
     "file": "item_049.mp3",
     "hash": "1784fce8f1986397d9b808b553c1a32e57ca60bcbc88cd0027d5832cb1f98ae8"
@@ -16846,6 +16906,10 @@
   "https://x.com/kaeruuuuuuu/status/2133791301409927536": {
     "file": "item_003.mp3",
     "hash": "fbfc62f92360abf76ec515d12d654fdb036ff16c08934a47d04b935aeca769b5"
+  },
+  "https://x.com/kaeruuuuuuu/status/2134578536598171984": {
+    "file": "item_008.mp3",
+    "hash": "8fdf09fcf11155b158dedf96ac78efdf128b1e1e9f50ebfa8aa8eceaea50e6a2"
   },
   "https://x.com/kaguras_art/status/2129909852549857397": {
     "file": "item_007.mp3",
@@ -18063,6 +18127,10 @@
     "file": "item_008.mp3",
     "hash": "2c8d7544c9ff224603204c856b16bf28514e4085689f27352f32b352aa0ac57d"
   },
+  "https://x.com/natu4687/status/2135027525005005276": {
+    "file": "item_001.mp3",
+    "hash": "50a36d12407421d0faeb7c828d3f8d4a4b49faea69a8c1d55597690c42b80257"
+  },
   "https://x.com/navoreee/status/1877769290772025440": {
     "file": "item_043.mp3",
     "hash": "a97f958357796ade94329ea65c9399f04fe584487a9ee4754a0d720d3db6f62b"
@@ -19047,6 +19115,10 @@
     "file": "item_002.mp3",
     "hash": "a55d2ba20f55fa7b874a984b32172504e66641f6f79cf9532afed3016c60b169"
   },
+  "https://x.com/s0y0ring/status/2134172879210336468": {
+    "file": "item_013.mp3",
+    "hash": "ec33d5ca983ebf601a4f5029c8f0efdac27ff91fde28fe081eb8b77ae7d9497e"
+  },
   "https://x.com/s117renner/status/2126375112639488138": {
     "file": "item_046.mp3",
     "hash": "37998fe1685acb582af9342076eeb3efa2c08f82df3e25758166e0d7eb6a3887"
@@ -19355,9 +19427,17 @@
     "file": "item_049.mp3",
     "hash": "c97d6cd233d7fb6da53f55105a9b4e775e7eb62ed9b1ef355bb4168521a06e3a"
   },
+  "https://x.com/skyregalias/status/1428460131415564289": {
+    "file": "item_003.mp3",
+    "hash": "fd5241b14afb2558d35c8d83b23c22e3d28ae82c93fb8a2532492087e474960b"
+  },
   "https://x.com/smallfrykwii/status/2118655480482705576": {
     "file": "item_029.mp3",
     "hash": "96a6a192cd4f45f025fb14c25a8e2a1a404e7908105b40cb083b0d53d082791c"
+  },
+  "https://x.com/smolersmol/status/2135024084635234328": {
+    "file": "item_006.mp3",
+    "hash": "1d2d321c356dcc15117f03f80c3784e947e48aec923e2b9e0031d13d4c936875"
   },
   "https://x.com/snidys/status/2117687229422415962": {
     "file": "item_010.mp3",
@@ -19398,6 +19478,10 @@
   "https://x.com/sooya__65/status/2128819188970201573": {
     "file": "item_010.mp3",
     "hash": "f42448abc68b54604d4c2a3e6d184613af3fa9dd9d8500a22a2b4ed57cf975a4"
+  },
+  "https://x.com/soraneko888/status/2134431081743192346": {
+    "file": "item_010.mp3",
+    "hash": "c39e79f5a9888e4af371d62bdcfc391bf776bdec729959c4183b31f04ae6302a"
   },
   "https://x.com/sosososalle2/status/2126187999125709138": {
     "file": "item_014.mp3",
