@@ -1115,6 +1115,10 @@
     "file": "item_002.mp3",
     "hash": "d610add74c88371ef8474b5f55c2c0b9b38a8c04912aa6e4093b694fb1fb32e1"
   },
+  "https://i.pximg.net/img-original/img/2009/09/13/03/30/41/6129071_p0.jpg": {
+    "file": "item_015.mp3",
+    "hash": "096dc7cd59c20ae216da9c511f3699e6fc851d5d778b41c8aa4a4a77fdbe421f"
+  },
   "https://i.pximg.net/img-original/img/2010/05/13/07/49/46/10616798_p0.jpg": {
     "file": "item_020.mp3",
     "hash": "cfc148ea4dc43856ad256e2997e4bc7c51a80b626c04621494c6d96a5e220243"
@@ -1539,6 +1543,10 @@
     "file": "item_034.mp3",
     "hash": "fbee64c2de255faad9e8bbcf657b1fceedc3684959b92e446eb39702185729b4"
   },
+  "https://i.pximg.net/img-original/img/2022/11/29/18/42/01/102961260_p0.png": {
+    "file": "item_027.mp3",
+    "hash": "5b87be654ea763b9d95c4b6dc43763c1411966948af0b76efa2b3f59f5b6c4f2"
+  },
   "https://i.pximg.net/img-original/img/2022/12/05/10/36/17/103356159_p2.jpg": {
     "file": "item_023.mp3",
     "hash": "b377684d93ba1de2770f50377a8be258c4ea3678293cee5a5057374f01b154c5"
@@ -1678,6 +1686,10 @@
   "https://i.pximg.net/img-original/img/2023/12/14/13/48/18/114216034_p0.jpg": {
     "file": "item_041.mp3",
     "hash": "1fe4e454ecdb89df7f9cbc38f06d1a674cf94cd7a6458bf5f0b49d0b1f0459e6"
+  },
+  "https://i.pximg.net/img-original/img/2023/12/16/10/50/11/114267760_p4.png": {
+    "file": "item_012.mp3",
+    "hash": "1828de37d8a1576dec5792d4c595021316de9ceb8d5def9c0701908a94d5f927"
   },
   "https://i.pximg.net/img-original/img/2023/12/17/00/00/08/114287637_p0.png": {
     "file": "item_039.mp3",
@@ -4215,9 +4227,29 @@
     "file": "item_014.mp3",
     "hash": "226cc75ba162bb32081fbbd4d5b56e48f1d9718d9205284014e2cac2473200d0"
   },
+  "https://i.pximg.net/img-original/img/2026/12/25/14/11/31/153682763_p0.jpg": {
+    "file": "item_022.mp3",
+    "hash": "ea7341b29056c1a0528ad125fd979a71595c597710d56f334a0f2142fc69c894"
+  },
   "https://i.pximg.net/img-original/img/2026/12/25/16/48/32/153687385_p0.png": {
     "file": "item_001.mp3",
     "hash": "aea27d52124708e41eef9565a373144062e9987687482cf984f11a36aa3c2c05"
+  },
+  "https://i.pximg.net/img-original/img/2026/12/25/17/14/08/153683117_p1.jpg": {
+    "file": "item_003.mp3",
+    "hash": "17fcdfcfa9bd873b898c1dbcf8b9c2ac422eb0c44da10c0d5b36fb98b292a0ae"
+  },
+  "https://i.pximg.net/img-original/img/2026/12/25/19/25/58/153694887_p0.png": {
+    "file": "item_016.mp3",
+    "hash": "af768b60a79647a8b9d12be16c57609094484dac655eabc6561c46766b07941b"
+  },
+  "https://i.pximg.net/img-original/img/2026/12/25/19/25/58/153694887_p1.png": {
+    "file": "item_017.mp3",
+    "hash": "092e1d671965d22b9b3b281374901da816bbc5a0677a987e8fec19cce6e40b8a"
+  },
+  "https://i.pximg.net/img-original/img/2026/12/25/22/35/20/153707539_p0.png": {
+    "file": "item_006.mp3",
+    "hash": "009f67ba3f3769054e548a65d390a2d55ebf8f6d0fb949399d975da5976cc32e"
   },
   "https://icejiangyusky.lofter.com/post/1d7497b1_3f94b937b": {
     "file": "item_006.mp3",
@@ -4954,6 +4986,10 @@
   "https://www.bilibili.com/opus/1285437656801476641": {
     "file": "item_033.mp3",
     "hash": "21d94b9c185268e6c3e3b6608735d953083b29d0116130312c1ff700c1c8fc31"
+  },
+  "https://www.bilibili.com/opus/1285701655584571399": {
+    "file": "item_026.mp3",
+    "hash": "fafa4655cdbaa71df133896b1acdd19915cc08806aae32ee4eeffe6b75e122d0"
   },
   "https://www.bilibili.com/video/BV1KoyezME7d/": {
     "file": "item_049.mp3",
@@ -7325,7 +7361,7 @@
   },
   "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026": {
     "file": "Hello_and_Merry_Christmas,_and_welcome_to_a_specia.mp3",
-    "hash": "21aad4585769e8e074216d920aa516f4d718d2a0e39f86afa39bf33c9f19dfd2"
+    "hash": "b7e85ae567ba9c896d3f27667c144393012daf5f04fc86bcce4e18101e04719f"
   },
   "https://www.eurogamer.net/what-weve-been-playing-big-update-after-launch": {
     "file": "Welcome_back_to_our_regular_feature_where_we_say_a.mp3",
@@ -9499,6 +9535,10 @@
     "file": "HBO's_Harry_Potter_director_Mark_Mylod_gives_a_Vol.mp3",
     "hash": "968f9a50a04f370d9e14fcb080c894c2bc2799575b501a4b7669faaa9b033a3b"
   },
+  "https://www.ign.com/articles/harry-potter-hbo-premiere-adds-a-non-canon-scene-director-explains-why": {
+    "file": "Harry_Potter_HBO_director_Mark_Mylod_explains_why_.mp3",
+    "hash": "90c0454023d6cb4738dd5170d8fbc186cfcac9048ef580a08188f513262ba8dd"
+  },
   "https://www.ign.com/articles/harry-potter-hbo-show-imagines-dolly-parton-and-prince-as-secret-wizards": {
     "file": "Harry_Potter's_HBO_series_puts_Dolly_Parton_and_Pr.mp3",
     "hash": "6848e88d56811d7688d8f6bba99610742a988facd680f91ae25ccae9e6bdf289"
@@ -11097,7 +11137,7 @@
   },
   "https://www.ign.com/articles/russo-brothers-avengers-doomsday-made-for-children": {
     "file": "The_Russo_brothers_have_said_people_forget_sometim.mp3",
-    "hash": "a98c6cedf081d0e715813b20ab58cd79906c6ed0f224252cc33bdec82a28c44c"
+    "hash": "cbef93ee22109a8d7740847ef14014de582179517c36ec20f26274b43623eb2d"
   },
   "https://www.ign.com/articles/sam-altman-is-spending-millions-on-doomsday-bunker-but-insists-its-not-to-prepare-for-ai-apocalypse": {
     "file": "Sam_Altman,_who_famously_joked_about_AI_ending_the.mp3",
@@ -11437,7 +11477,7 @@
   },
   "https://www.ign.com/articles/sugar-dark-matter-citadel-and-more-tv-shows-are-dead-as-some-of-the-biggest-streamers-quietly-cancel-multiple-projects": {
     "file": "Sugar,_Dark_Matter,_Man_on_Fire,_Citadel,_and_more.mp3",
-    "hash": "640c3371eb8225fe6295c94441344a407572bbf5e1b3cb4539ded3b4cdb24eb6"
+    "hash": "4d22cc994b3e9f053b836bd9537f03dffd0c7d5026fd5d4c95ae7b18ee9deadc"
   },
   "https://www.ign.com/articles/sunrise-on-the-reaping-director-reveals-that-every-hunger-games-movie-has-initially-been-rated-r": {
     "file": "Longtime_director_of_The_Hunger_Games_franchise_Fr.mp3",
@@ -11497,7 +11537,7 @@
   },
   "https://www.ign.com/articles/the-54th-annual-saturn-awards-date-revealed-ign-to-livestream-the-show-worldwide": {
     "file": "The_Academy_of_Science_Fiction,_Fantasy,_and_Horro.mp3",
-    "hash": "5d8e2c324f2e8174c446bc4dccc7b9a1bb1aa33817b75aec724d4f0e4b20d91d"
+    "hash": "4320bc0d2d77acbce04802fa48edba9ab2f6047298815877f4188771d41ea144"
   },
   "https://www.ign.com/articles/the-avatar-seven-havens-season-1-blu-ray-where-to-buy": {
     "file": "item_016.mp3",
@@ -11701,7 +11741,7 @@
   },
   "https://www.ign.com/articles/the-russo-brothers-fuel-speculation-after-avengers-doomsday-leaves-much-loved-characters-fates-a-mystery": {
     "file": "Directors_the_Russo_Brothers_have_fueled_speculati.mp3",
-    "hash": "a9522b324a1eb48f35da54f835a4f17e32c45b29e86d5054202f0e9a375718c3"
+    "hash": "70e3194d60ed9571d0ac644f2c5d7c94aaf1dd7400098dadb729332ab3c4117f"
   },
   "https://www.ign.com/articles/the-simpsons-hit-run-remaster-announced-for-ps5-xbox-series-xs-nintendo-switch-2-and-pc": {
     "file": "The_Simpsons_Hit_&_Run,_the_fan_favorite_game_star.mp3",
@@ -12626,6 +12666,10 @@
   "https://www.rednote.com/discovery/item/6b2b47650000000016008a60?xsec_token=ABzV-QSfKUP2DEKKrCWM1VGkZr7OEVEpDpQ4qqWajZOuc%3D&xsec_source=pc_user": {
     "file": "item_009.mp3",
     "hash": "f8b5617d5baf993fcda71139127e5fcbbf894243ef9bf67576602689f9b65f8f"
+  },
+  "https://www.rednote.com/discovery/item/6b2d4181000000000a03f273?xsec_token=ABxbN-Du7OygJ-B0SDvZP-xbIeBh_iGJApWmrN5L99fPU=": {
+    "file": "item_024.mp3",
+    "hash": "8eb7a1cfa49db87be7f3a864b37a0f59202d9a8c79d7838a1498df78e6eabdc7"
   },
   "https://www.tumblr.com/candychameleon/690412530126946304/please-i-wanna-know-how-lady-macaron-and": {
     "file": "item_026.mp3",
@@ -13739,6 +13783,10 @@
     "file": "item_024.mp3",
     "hash": "b879d3af8b626293dde42cb682140b5f772e3b05e547efb73b5644f112fa47a6"
   },
+  "https://x.com/Eidis_Scarlet/status/2136245752326406145": {
+    "file": "item_025.mp3",
+    "hash": "884c80061879b6e3a4be73d400480061927cebf89c057b2c2b9d8a0b1199d816"
+  },
   "https://x.com/ElevenElevh4bh/status/2123091861929922835": {
     "file": "item_005.mp3",
     "hash": "724869b323e23dfb22a113f30affc959b1df22b8cc4b9bd448527e62e4f08565"
@@ -14038,6 +14086,10 @@
   "https://x.com/Hubobo_carocaro/status/2115963038180442592": {
     "file": "item_005.mp3",
     "hash": "786b72e473f072de570683834d09189472a7d7605582583b0c595813ed651b84"
+  },
+  "https://x.com/HundredBurger/status/2136389344994988208": {
+    "file": "item_009.mp3",
+    "hash": "897c7db865d5ac0e169417dae26e70febffbcfce0bca379341f93e81db3d6b52"
   },
   "https://x.com/Huskychuk/status/2120804795221237833": {
     "file": "item_029.mp3",
@@ -15099,6 +15151,10 @@
     "file": "item_014.mp3",
     "hash": "bccb73bb6a5ecc113ef244d90a95570d5b2085314d9f239130399c6444dde06a"
   },
+  "https://x.com/Sakkisub_7/status/2123449256178786745": {
+    "file": "item_021.mp3",
+    "hash": "fbca33d177f11aafab35db7742174afd6cd47a791df01d696b2e4408c9f5ae03"
+  },
   "https://x.com/SaltdCrmell/status/2133206823432004051": {
     "file": "item_037.mp3",
     "hash": "e4e5271d40710dd8df71cdb994b4d0a9b3f62c12348266c66c200f577764f094"
@@ -15498,6 +15554,10 @@
   "https://x.com/VYRLW/status/2134304541046906880": {
     "file": "item_000.mp3",
     "hash": "ab436f4d3a02aba36ae28b37820d8cfe20d19d909026dc66faa0bcfc624915de"
+  },
+  "https://x.com/VYRLW/status/2136386716529516840": {
+    "file": "item_002.mp3",
+    "hash": "63b1026a2b7ddcb7a026004320db107148bd1859794bab8948b56c2296c5b270"
   },
   "https://x.com/Valenka_d/status/2122641852167864578": {
     "file": "item_008.mp3",
@@ -16639,6 +16699,10 @@
     "file": "item_043.mp3",
     "hash": "0c00d1040b0a3891123364539e2cf6b26396697bbb0dea8eae8116a261da06e2"
   },
+  "https://x.com/cl_awlikegl/status/2136433450764972508": {
+    "file": "item_007.mp3",
+    "hash": "0a216244c801b8ae02fd9af77a2bcf529b1c1a8018dbd6834aa6f8537f8c23ff"
+  },
   "https://x.com/clate58/status/2114082307472752708": {
     "file": "item_014.mp3",
     "hash": "9925b3113924d1abe53c4da25fa5e92c8e309c99d617dbcf6fa0dd09554ae115"
@@ -17006,6 +17070,10 @@
   "https://x.com/eusuntrio/status/2114856875569385576": {
     "file": "item_000.mp3",
     "hash": "bb46edeeff1eec794a83e00ef966a352591db261935c659870a8cb4fad0d7cdb"
+  },
+  "https://x.com/evanesciap1lled/status/2136190207661953341": {
+    "file": "item_004.mp3",
+    "hash": "c40c3130c3cf98fccb8075a544b5fed7f86c9bf868fd7a4139ee8edd4c48c262"
   },
   "https://x.com/evil_satyre/status/2134693153307546096": {
     "file": "item_007.mp3",
@@ -17506,6 +17574,10 @@
   "https://x.com/harapekomanma/status/2130678875177017843": {
     "file": "item_033.mp3",
     "hash": "984d998370c573dd3387574faf469f0c0131aa43b08b40cb5a7be61991bf67b1"
+  },
+  "https://x.com/harapekomanma/status/2136401569650254336": {
+    "file": "item_020.mp3",
+    "hash": "e40f6055a32dcd007a15fd687bb20ac148b2b3753da8b22bcfb3bfc6a6c48632"
   },
   "https://x.com/haru_izumizu/status/2116212337279750214": {
     "file": "item_023.mp3",
@@ -18086,6 +18158,14 @@
   "https://x.com/jyuyasan/status/1984918302876180955": {
     "file": "item_024.mp3",
     "hash": "e8945d11d62468f8e5f1b0ec305477d5cc032970b8cc9487afedc0779627ff65"
+  },
+  "https://x.com/k0getsu_art/status/1999836012810531140": {
+    "file": "item_000.mp3",
+    "hash": "3ffb99b946f3493a028fccf54026c0f8d460d8393bb9df5969234be04bbae915"
+  },
+  "https://x.com/k0getsu_art/status/2002730147821347152": {
+    "file": "item_001.mp3",
+    "hash": "5bca00cc699e77627444e743cfe12ff0e4d8b6404e1d4f714af67dd348edebaa"
   },
   "https://x.com/k1mm166/status/2060025337338384500": {
     "file": "item_002.mp3",
@@ -18706,6 +18786,10 @@
   "https://x.com/maiisheree/status/2122453617651405212": {
     "file": "item_015.mp3",
     "hash": "0c48b415df75f54d9275db5c1a016b8d8e2ccfc6bdac96d9233d585876cc4c58"
+  },
+  "https://x.com/maisonkanure/status/2136106560745345387": {
+    "file": "item_005.mp3",
+    "hash": "a0def0f5e88e07907120b3bd87d357be85db08d37cbd2b9fe009eacde633f37d"
   },
   "https://x.com/majimozzi/status/2135455239260229973": {
     "file": "item_004.mp3",
@@ -19491,6 +19575,10 @@
     "file": "item_013.mp3",
     "hash": "6991a8f3dd7a6064c7121a9dca89fc02149d90a1bcfc6206823546e116c40e5d"
   },
+  "https://x.com/niigouki/status/2136346291634577639": {
+    "file": "item_023.mp3",
+    "hash": "27a65dc13c1b94080c8f05a353724f9ab0af4cd4102e08b5a005c0e2bd5d4649"
+  },
   "https://x.com/niiniel_art/status/1530638339900116992": {
     "file": "item_042.mp3",
     "hash": "4d70879006ec29ea33a21abd236a8a9574e638fdc3d6b179bbc8e6a5d6452f82"
@@ -19823,6 +19911,10 @@
     "file": "item_000.mp3",
     "hash": "398292cfd4ef631950663a407656f2017f48bff0d3edb4ffaf2cab81b1989921"
   },
+  "https://x.com/omayu__/status/2136291413289796085": {
+    "file": "item_018.mp3",
+    "hash": "eeae84b5826d61beee118f6c8eb9ddef226b80ec4fac7de28c07c68e2fabef80"
+  },
   "https://x.com/omo_omochi_0/status/2120834291928367585": {
     "file": "item_021.mp3",
     "hash": "d70d8b297af79fa8fca95b1b020217d0fbb0de21068c18c7419cda55363e338f"
@@ -19890,6 +19982,10 @@
   "https://x.com/overZ_32/status/2122322600005394592": {
     "file": "item_016.mp3",
     "hash": "8a9330abe65e8c3468d28d13dc32f4d7292649058aaf997e9a220f17003d57b8"
+  },
+  "https://x.com/ow1804/status/2136054282436964775": {
+    "file": "item_010.mp3",
+    "hash": "589fad18d949fcf9e2acd99c72cbc45fc7c0b169a8009240b8efb6bf083e7fc2"
   },
   "https://x.com/owlweeb_/status/2129329188372959373": {
     "file": "item_035.mp3",
@@ -20515,6 +20611,10 @@
     "file": "item_002.mp3",
     "hash": "913371320dc6bef4330e02f897f63250892047d657a680ca3f61ac1f2fd73f15"
   },
+  "https://x.com/s_skylars/status/2136129106958057861": {
+    "file": "item_011.mp3",
+    "hash": "16daa02348a21d0b1be05d59e9077e6fce875e9e408a5d187b5511f92ecc23dc"
+  },
   "https://x.com/saharakisaragi/status/2131027099662340374": {
     "file": "item_000.mp3",
     "hash": "7ea0f5d6d88ec9225a7ca9bf4a2337be1f493ed8fdd0b3f0de75f3967d8d7e24"
@@ -20635,6 +20735,10 @@
     "file": "item_024.mp3",
     "hash": "cc786f46baeb46db5b2bc1b5b0ff6d4af611cc7eff6f0d5a468157e069009395"
   },
+  "https://x.com/seisyuntarotto/status/2136401575287607387": {
+    "file": "item_014.mp3",
+    "hash": "2353cc12277224f8e8fb473550b998838cd4e379b87826da8824fcd0428dd449"
+  },
   "https://x.com/semi_butai/status/2120554874392002673": {
     "file": "item_028.mp3",
     "hash": "91eb445d59d4aee988cebdeda85b063348545dbf1951c7718473754901941953"
@@ -20698,6 +20802,10 @@
   "https://x.com/shikisakisouka/status/2129594561274216845": {
     "file": "item_015.mp3",
     "hash": "24355f608850627cd0f6d027d4ea77526e8bb49fa86224e4854b1cf89f88bd7c"
+  },
+  "https://x.com/shimizurinne/status/2093280252164489656": {
+    "file": "item_008.mp3",
+    "hash": "d9df5609e50d2bd2843fe839c1bda4e7b8174041c05a50b44e7c14301f34bfbe"
   },
   "https://x.com/shineko27mm/status/2130316485356822689": {
     "file": "item_010.mp3",
@@ -20890,6 +20998,10 @@
   "https://x.com/sosososalle2/status/2126187999125709138": {
     "file": "item_014.mp3",
     "hash": "cc26c7579b92eaa0f5c628858faee836e9d128f3c16bd4f8201554299c44098b"
+  },
+  "https://x.com/sotsunaku/status/2136356278339616913": {
+    "file": "item_019.mp3",
+    "hash": "883f0e027e7673c452ffdd95676b6c51b02230359dc24001742adca620121a4e"
   },
   "https://x.com/sougetsu99/status/2121569610009030833": {
     "file": "item_010.mp3",
@@ -21614,6 +21726,10 @@
   "https://x.com/wompompd/status/2135005632650727716": {
     "file": "item_017.mp3",
     "hash": "35926329b8ee893c544c7c2c76122d09ef917dd4acc523ab15dfedae028eb58d"
+  },
+  "https://x.com/wompompd/status/2136294970177044885": {
+    "file": "item_013.mp3",
+    "hash": "c3359aa412ffec21d24ffbefd37bf20fe8074eb58accdb6d8c72db4e5919f069"
   },
   "https://x.com/wrq0077/status/2124156313106018440": {
     "file": "item_018.mp3",
