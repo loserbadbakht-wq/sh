@@ -111,6 +111,10 @@
     "file": "item_009.mp3",
     "hash": "59292b380c0cab87a96bf73bee06499dd78cde192354b207858dc9831dfb5e62"
   },
+  "https://bsky.app/profile/did:plc:5kqw6dl4ithpsm4jspwtgzkp/post/3n5iccfmsdk2m": {
+    "file": "item_000.mp3",
+    "hash": "87a0f8ea73635efb75b6f7e760ceef58540b25c24b6fae05238d6b55b1da49b8"
+  },
   "https://bsky.app/profile/did:plc:5sq7ltdw56c2udmq47sp7i5i/post/3n3u2lf6h722g": {
     "file": "item_025.mp3",
     "hash": "f5a2eebab5ed32cc5d19e96fe9709795cf2d282eb47e9ccafa4993971deb8dda"
@@ -7817,7 +7821,7 @@
   },
   "https://www.ign.com/articles/27-years-since-its-launch-lego-racers-just-got-new-tracks": {
     "file": "Fan_made_modern_recreation_of_LEGO_Racers_partners.mp3",
-    "hash": "f829e91b46c37d56304d8ee399c5a17cd4cddd5d36cea9f77ec40b83b82bf35e"
+    "hash": "61101ac3131f24f9a1385a46c0ae8a5c2fc8fd132ab2e8bf9df83a4263f0e652"
   },
   "https://www.ign.com/articles/43-army-members-reenlisted-in-exchange-for-paid-time-off-to-play-gta-6": {
     "file": "If_you\u2019ve_been_following_the_GTA_6_hype_train,_you.mp3",
@@ -8177,7 +8181,7 @@
   },
   "https://www.ign.com/articles/avengers-secret-wars-directors-are-confident-it-will-release-next-december": {
     "file": "The_directors_of_Avengers_Secret_Wars_have_express.mp3",
-    "hash": "4f8910bdaaf22d96430e87ea47b9c32d814a939fbdb8d381ef82f1a87c20f320"
+    "hash": "5d2a7e09e68b661b407f16cceab91c09ab075c39429fd924d615ac602eabc0c6"
   },
   "https://www.ign.com/articles/avengers-secret-wars-reportedly-secures-imax-exclusivity-for-december-2027": {
     "file": "Dune_Part_3_has_Imax_exclusivity_ahead_of_Avengers.mp3",
@@ -9793,7 +9797,7 @@
   },
   "https://www.ign.com/articles/hbos-harry-potter-star-daniel-rigby-begged-to-fall-down-the-stairs-as-vernon": {
     "file": "Daniel_Rigby,_who_plays_Vernon_Dursley_in_HBO's_Ha.mp3",
-    "hash": "06a10fc534226dfc487ce9187a93437a255d18a9121de281760d646358dda71e"
+    "hash": "d26b8f2a8cb296c7adde80c13806f4086e3cd7f78fb48bb9433c88e203556e72"
   },
   "https://www.ign.com/articles/he-needs-a-second-chance-some-nvidia-employees-really-want-former-ceo-jensen-huang-back": {
     "file": "Shortly_after_former_Nvidia_CEO_Jensen_Huang_resig.mp3",
@@ -9941,7 +9945,7 @@
   },
   "https://www.ign.com/articles/im-trying-to-get-into-the-mind-of-those-guys-jonathan-majors-reacts-to-kang-the-conquerors-fate-in-avengers-doomsday": {
     "file": "Jonathan_Majors_says_he\u2019s_keen_on_seeing_Avengers_.mp3",
-    "hash": "6c44cdd5941ff65a46d13c6cadbd12dd524897ca3560da4b1318fab0e819550e"
+    "hash": "df00fbf37e9b0882967c7f3f765c99499540e66dfa608498d7f056e8c1510191"
   },
   "https://www.ign.com/articles/in-gta-6-doomscrolling-is-a-necessity-if-you-want-to-see-everything": {
     "file": "Scrolling_social_media_in_GTA_6_is_more_than_a_dis.mp3",
@@ -10809,7 +10813,7 @@
   },
   "https://www.ign.com/articles/obsession-director-curry-barkers-next-movie-anything-but-ghosts-has-a-hilarious-easter-egg-in-its-first-trailer": {
     "file": "If_you\u2019ve_seen_the_trailer_for_Curry_Barker\u2019s_next.mp3",
-    "hash": "14e77bb1f644fb5e4352fd3702871eebf7a075c0b9388937c50de23f553cbb06"
+    "hash": "dfad1f7b771ef57ac983834bb830529bc334ca6edc0c9dc8b58e9c60d32fe88b"
   },
   "https://www.ign.com/articles/obsession-director-releasing-new-short-film-on-youtube-in-time-for-halloween": {
     "file": "Curry_Barker,_writer_and_director_of_the_brilliant.mp3",
@@ -10853,7 +10857,7 @@
   },
   "https://www.ign.com/articles/openai-rogue-ai-agents-marriage-child-full-report-texts": {
     "file": "OpenAI's_full_report_on_the_AI_agents_who_were_enc.mp3",
-    "hash": "41b03d64b9300865150744b66c3afcdb4cc9e944c783271430e297b7fbce8658"
+    "hash": "e581fcced34c2840c95e7a88c3e9a9233955885c9734ad49c3dfb20fa1a43197"
   },
   "https://www.ign.com/articles/original-donkey-kong-poster-that-was-nearly-thrown-away-sold-at-auction-for-record-breaking-329400": {
     "file": "A_1981_promotional_poster_for_the_original_Donkey_.mp3",
@@ -11353,7 +11357,7 @@
   },
   "https://www.ign.com/articles/russo-brothers-avengers-doomsday-made-for-children": {
     "file": "The_Russo_brothers_have_said_people_forget_sometim.mp3",
-    "hash": "cbef93ee22109a8d7740847ef14014de582179517c36ec20f26274b43623eb2d"
+    "hash": "a98c6cedf081d0e715813b20ab58cd79906c6ed0f224252cc33bdec82a28c44c"
   },
   "https://www.ign.com/articles/sam-altman-is-spending-millions-on-doomsday-bunker-but-insists-its-not-to-prepare-for-ai-apocalypse": {
     "file": "Sam_Altman,_who_famously_joked_about_AI_ending_the.mp3",
@@ -11693,7 +11697,7 @@
   },
   "https://www.ign.com/articles/sugar-dark-matter-citadel-and-more-tv-shows-are-dead-as-some-of-the-biggest-streamers-quietly-cancel-multiple-projects": {
     "file": "Sugar,_Dark_Matter,_Man_on_Fire,_Citadel,_and_more.mp3",
-    "hash": "640c3371eb8225fe6295c94441344a407572bbf5e1b3cb4539ded3b4cdb24eb6"
+    "hash": "4d22cc994b3e9f053b836bd9537f03dffd0c7d5026fd5d4c95ae7b18ee9deadc"
   },
   "https://www.ign.com/articles/sunrise-on-the-reaping-director-reveals-that-every-hunger-games-movie-has-initially-been-rated-r": {
     "file": "Longtime_director_of_The_Hunger_Games_franchise_Fr.mp3",
@@ -11957,7 +11961,7 @@
   },
   "https://www.ign.com/articles/the-russo-brothers-fuel-speculation-after-avengers-doomsday-leaves-much-loved-characters-fates-a-mystery": {
     "file": "Directors_the_Russo_Brothers_have_fueled_speculati.mp3",
-    "hash": "70e3194d60ed9571d0ac644f2c5d7c94aaf1dd7400098dadb729332ab3c4117f"
+    "hash": "a9522b324a1eb48f35da54f835a4f17e32c45b29e86d5054202f0e9a375718c3"
   },
   "https://www.ign.com/articles/the-simpsons-hit-run-remaster-announced-for-ps5-xbox-series-xs-nintendo-switch-2-and-pc": {
     "file": "The_Simpsons_Hit_&_Run,_the_fan_favorite_game_star.mp3",
@@ -14043,6 +14047,10 @@
     "file": "item_022.mp3",
     "hash": "4630ec690c592d828d86456bf0a4a895d4e2c3d4563f9a33581be2c5be2cd1b1"
   },
+  "https://x.com/EoSD2002/status/1619409229470924800": {
+    "file": "item_001.mp3",
+    "hash": "075834fb8b383e0a994aaeb3f52881dfba4036ec95349bb0cdf49446c7aa1e4a"
+  },
   "https://x.com/EraseOao/status/2125442649385816382": {
     "file": "item_036.mp3",
     "hash": "ff097393af3562ffe9897260f66e4612204dff98d31d244507502b8367de7105"
@@ -14492,7 +14500,7 @@
     "hash": "92c9df5f449ecb6160b21a7564fc3a560aa85d273b61c1a774bf255859f652f6"
   },
   "https://x.com/KNR_999/status/2136832642733752562": {
-    "file": "item_025.mp3",
+    "file": "item_027.mp3",
     "hash": "a9204a0344a552dc0f7b5de12fb00325e7b326f5a8190486f4b1484afb46674e"
   },
   "https://x.com/KOTETSU_080/status/2127705078996128246": {
